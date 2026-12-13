@@ -3,6 +3,8 @@ import type { APIRoute } from "astro";
 const pages = ["/", "/about/", "/projects/", "/skills/", "/contact/"];
 
 export const GET: APIRoute = ({ site }) => {
+  if (!site) return new Response("Site URL is not configured", { status: 500 });
+
   const urls = pages.map((path) => {
     const location = new URL(path, site).toString();
     return "  <url><loc>" + location + "</loc></url>";
