@@ -50,7 +50,7 @@ export const projects: Project[] = [
     details: "Built around series, volumes, chapter navigation, and language editions. Development focuses on consistent reading experiences and organized translations.",
     status: "Building", statusLabel: "In development", initials: "TW", accent: "cyan",
     stack: ["HTML", "CSS", "JavaScript", "Cloudflare"],
-    website: "https://tidewritten.gcr4cked.dpdns.org/",
+    website: "https://tidewritten.gc.run.place/",
   },
   {
     name: "OPsCoder",
