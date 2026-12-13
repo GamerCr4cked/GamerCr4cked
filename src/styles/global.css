@@ -168,8 +168,7 @@ button { font: inherit; }
 /* About */
 .about-profile { display: grid; grid-template-columns: .7fr 1.3fr; gap: 80px; }
 .profile-aside { display: flex; flex-direction: column; align-items: flex-start; }
-.profile-monogram { display: grid; place-items: center; width: 190px; height: 190px; margin-bottom: 28px; border: 1px solid rgba(101,232,224,.4); background: radial-gradient(circle at 35% 30%,rgba(101,232,224,.19),rgba(16,26,39,.8) 65%); color: var(--paper); font: 800 57px var(--font-mono); letter-spacing: -7px; box-shadow: 0 0 70px rgba(101,232,224,.07); }
-.profile-monogram span { color: var(--cyan); font-size: 25px; vertical-align: top; }
+.profile-avatar { display: block; width: 190px; height: 190px; margin-bottom: 28px; object-fit: cover; border: 1px solid rgba(101,232,224,.48); border-radius: 28px; background: #0a1421; box-shadow: 0 0 70px rgba(101,232,224,.10); }
 .profile-caption { color: var(--muted); font-size: 12px; }
 .profile-copy h2 { margin: 0 0 22px; font-size: clamp(27px,3.4vw,39px); line-height: 1.2; letter-spacing: -1.6px; }
 .profile-copy p { color: var(--muted); font-size: 13px; line-height: 2; }
@@ -278,7 +277,7 @@ button { font: inherit; }
   .page-hero { padding-block: 75px 52px; }
   .page-hero h1 { font-size: clamp(46px,10vw,68px); letter-spacing: -3px; }
   .about-profile,.contact-section,.learning-strip { grid-template-columns: 1fr; gap: 38px; }
-  .profile-monogram { width: 140px; height: 140px; font-size: 44px; }
+  .profile-avatar { width: 140px; height: 140px; }
   .interest-grid { grid-template-columns: 1fr; }
   .interest-card { min-height: 0; }
   .process-list > div { grid-template-columns: 38px 1fr; gap: 10px 15px; }
@@ -540,7 +539,7 @@ body {
   border-color: rgba(101,232,224,.3);
   box-shadow: 0 16px 40px rgba(0,0,0,.18);
 }
-.profile-monogram { border-radius: 28px; }
+
 .account-card { transition: padding .3s var(--ease-out), background .3s ease, border-color .3s ease; }
 .account-card:hover { border-color: rgba(101,232,224,.18); }
 .contact-cta { background: radial-gradient(ellipse at 80% 50%,rgba(36,149,143,.16),transparent 48%),linear-gradient(120deg,#0d141e,#0b121c); }
