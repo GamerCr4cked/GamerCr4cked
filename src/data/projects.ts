@@ -57,7 +57,7 @@ export const projects: Project[] = [
     description: "A home for stories that stay: an online light-novel library built around series, volumes, chapters, and language editions.",
     details: "The reading platform brings serialized fiction into a calm, aquatic-themed experience, with English and Romanized language editions and chapter-by-chapter navigation.",
     status: "Building", statusLabel: "In development", initials: "TW", accent: "cyan",
-    stack: ["Astro", "TypeScript", "CSS", "Cloudflare"],
+    stack: ["HTML", "CSS", "JavaScript", "Cloudflare"],
     repository: "https://github.com/GamerCr4cked/Tidewritten",
     website: "https://tidewritten.gc.run.place/",
   },
