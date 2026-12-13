@@ -63,7 +63,7 @@ export const projects: Project[] = [
     status: "Building", statusLabel: "In development", initials: "TW", accent: "cyan",
     stack: ["HTML", "CSS", "JavaScript", "Cloudflare"],
     repository: "https://github.com/GamerCr4cked/Tidewritten",
-    website: "https://tidewritten.gc.run.place/",
+    website: "https://tidewritten.gcr4cked.dpdns.org/",
   },
   {
     name: "OPsCoder",
