@@ -1,72 +1,78 @@
-# GamerCr4cked
+<h1 align="center">Hey, I'm GamerCr4cked 👋</h1>
+<p align="center">
+  <strong>Developer · Builder · Gamer</strong><br />
+  I turn ideas into useful software — from web experiences and AI tools to Discord bots, Minecraft plugins, and games.
+</p>
 
-Personal portfolio for GamerCr4cked.
+<p align="center">
+  <a href="https://gcr4cked.dpdns.org">Portfolio</a> ·
+  <a href="https://github.com/GamerCr4cked">GitHub</a>
+</p>
 
-## Stack
+---
 
-- Astro — static site framework and component architecture
-- TypeScript — typed project data and browser-side scripts
-- Tailwind CSS v4 — design tokens and utility tooling
-- Custom CSS — responsive visual system and component styling
-- Cloudflare Pages — static hosting and deployment
+## About me
 
-The site is statically generated. It does not require a database, server runtime, or client-side UI framework.
+I'm GamerCr4cked (GC), a developer who enjoys building projects from the ground up and learning by shipping real things.
 
-## Development
+- 💻 I work across **web development, Python, Java, and JavaScript**.
+- ☕ I especially enjoy **Java plugin development** and creating custom Minecraft server systems.
+- 🤖 I build **Discord bots and AI-powered applications**.
+- 🎮 I'm interested in game platforms, RPG systems, and interactive experiences.
+- 🧩 I like bringing separate ideas together into polished, usable products.
 
-Requirements: Node.js 22.12.0 or newer (Node.js 24 is selected in .nvmrc).
+## Tech I work with
 
-~~~bash
-npm install
-npm run dev
-~~~
+**Languages**  
+Java · Python · JavaScript · TypeScript · HTML · CSS
 
-## Quality checks and build
+**Tools & platforms**  
+Node.js · Electron · Astro · Discord.js · SQLite · Paper / Purpur · Cloudflare · Git · GitHub
 
-~~~bash
-npm run check
-npm run build
-npm run preview
-~~~
+## Selected projects
 
-The build runs Astro's type and component checks before generating the static site in dist/.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/GamerCr4cked/GamerCr4cked/main/public/images/projects/turnova-banner.webp" alt="TURNOVA banner" width="100%" />
+      <strong>TURNOVA</strong><br />
+      Multiplayer Discord party-game bot<br />
+      <sub>Complete · Maintenance</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/GamerCr4cked/GamerCr4cked/main/public/images/projects/nexora-banner.webp" alt="NEXORA banner" width="100%" />
+      <strong>NEXORA</strong><br />
+      Context-aware Discord AI assistant<br />
+      <sub>Complete · Maintenance</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/GamerCr4cked/GamerCr4cked/main/public/images/projects/kiko-banner.webp" alt="Kiko banner" width="100%" />
+      <strong>Kiko</strong><br />
+      Friendly AI companion for Discord<br />
+      <sub>Complete · Maintenance</sub>
+    </td>
+  </tr>
+</table>
 
-## Cloudflare Pages
+### What I'm building now
 
-Update the existing Pages project build settings:
+| Project | What it is |
+| --- | --- |
+| [OPsCoder](https://github.com/GamerCr4cked/OPsCoder) | A Windows AI client with multiple provider connections and persistent chats. |
+| [Omnyx](https://github.com/GamerCr4cked/Omnyx) | A desktop game platform designed to host and run separate games. |
+| [Tidewritten](https://github.com/GamerCr4cked/Tidewritten) | A light-novel library for serialized stories and language editions. |
+| PowerCoreSMP | A Java-based Minecraft plugin ecosystem currently being reworked. |
 
-- Framework preset: Astro
-- Build command: npm run build
-- Build output directory: dist
-- Root directory: /
-- Node.js version: 24 (or another supported version at or above 22.12)
+## Find me
 
-The repository keeps the existing public routes:
+- 🌐 **Website:** [gcr4cked.dpdns.org](https://gcr4cked.dpdns.org)
+- 🧑‍💻 **GitHub:** [@GamerCr4cked](https://github.com/GamerCr4cked)
 
-- /
-- /about/
-- /projects/
-- /skills/
-- /contact/
+---
 
-A sitemap is generated at /sitemap.xml, and a custom not-found page is generated at /404.html.
+<p align="center"><sub>Built with curiosity, caffeine, and a lot of iterations. — GC</sub></p>
 
-## Project structure
-
-- src/pages/ — route pages
-- src/components/ — shared layout and project components
-- src/data/projects.ts — typed project showcase data
-- src/styles/global.css — Tailwind entry point and site design system
-- src/scripts/ — small browser-side interactions
-- public/ — static assets copied into the build output
-
-## Updating projects
-
-Edit src/data/projects.ts. Keep each project's status accurate:
-
-- Complete — feature work is complete; maintenance may continue.
-- Building — actively in development.
-- Rework — an existing project is being revised.
-- Experiment — exploratory work, not a finished product.
-
-Do not mark a project complete simply because it has a public repository.
+<!--
+This is the profile README for GamerCr4cked.
+The repository also contains the source code for the personal portfolio website.
+-->

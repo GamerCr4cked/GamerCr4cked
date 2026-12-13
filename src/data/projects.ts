@@ -13,7 +13,8 @@ export interface Project {
   repository?: string;
   sourcePrivate?: boolean;
   website?: string;
-  image?: string;
+  avatar?: string;
+  banner?: string;
   featured?: boolean;
 }
 
@@ -26,7 +27,8 @@ export const projects: Project[] = [
     status: "Complete", statusLabel: "Complete · Maintenance", initials: "T", accent: "violet",
     stack: ["Node.js", "Discord.js", "Gemini", "SQLite"],
     sourcePrivate: true,
-    image: "/images/projects/turnova.png",
+    avatar: "/images/projects/turnova.png",
+    banner: "/images/projects/turnova-banner.webp",
     featured: true,
   },
   {
@@ -37,7 +39,8 @@ export const projects: Project[] = [
     status: "Complete", statusLabel: "Complete · Maintenance", initials: "N", accent: "cyan",
     stack: ["Node.js", "Discord.js", "SQLite", "Google Gemini"],
     sourcePrivate: true,
-    image: "/images/projects/nexora.png",
+    avatar: "/images/projects/nexora.png",
+    banner: "/images/projects/nexora-banner.webp",
     featured: true,
   },
   {
@@ -48,7 +51,8 @@ export const projects: Project[] = [
     status: "Complete", statusLabel: "Complete · Maintenance", initials: "K", accent: "lime",
     stack: ["Node.js", "Discord.js", "SQLite", "Google Gemini"],
     sourcePrivate: true,
-    image: "/images/projects/kiko.png",
+    avatar: "/images/projects/kiko.png",
+    banner: "/images/projects/kiko-banner.webp",
     featured: true,
   },
   {

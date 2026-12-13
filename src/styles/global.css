@@ -554,3 +554,55 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .project-card,.project-card::after,.project-cover img,.button,.nav-contact,.brand-avatar,.interest-card,.skill-panel,.project-action { transition: none !important; }
 }
+
+/* Project artwork: separate 17:6 banners and square 1:1 avatars */
+.project-card { padding: 0 !important; overflow: hidden; border-radius: 26px; }
+.project-cover {
+  width: 100%;
+  height: auto !important;
+  aspect-ratio: 17 / 6;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 0;
+  background: #08111d;
+}
+.project-cover .project-banner {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 17 / 6;
+  padding: 0;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+  transition: transform .65s cubic-bezier(.22,1,.36,1), filter .45s ease;
+}
+.project-card:hover .project-cover .project-banner { transform: scale(1.025); }
+.project-cover-shade { background: linear-gradient(180deg, rgba(4,9,16,.02) 35%, rgba(4,9,16,.64) 100%); }
+.project-cover-label { left: 17px; bottom: 11px; }
+.project-card-content { padding: 21px 23px 22px; }
+.project-card-heading { display: flex; align-items: flex-start; gap: 13px; }
+.project-avatar {
+  display: block;
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 1px solid rgba(125,220,230,.25);
+  background: #0a1421;
+  box-shadow: 0 5px 18px rgba(0,0,0,.24), 0 0 20px rgba(101,232,224,.07);
+  transition: transform .35s cubic-bezier(.22,1,.36,1), border-color .3s ease, box-shadow .3s ease;
+}
+.project-card:hover .project-avatar { transform: translateY(-2px) rotate(-2deg); border-color: rgba(101,232,224,.55); box-shadow: 0 8px 22px rgba(0,0,0,.25), 0 0 22px rgba(101,232,224,.13); }
+.project-monogram { flex: 0 0 52px; width: 52px; height: 52px; aspect-ratio: 1 / 1; border-radius: 15px; }
+@media (max-width: 760px) {
+  .project-cover { aspect-ratio: 17 / 6; height: auto !important; }
+  .project-card-content { padding: 19px 20px 21px; }
+  .project-avatar,.project-monogram { flex-basis: 48px; width: 48px; height: 48px; }
+}
+@media (max-width: 420px) {
+  .project-card { padding: 0 !important; }
+  .project-card-top { align-items: center; flex-direction: row; }
+}

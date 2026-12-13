@@ -4,9 +4,9 @@ interface Props { project: Project; index: number; }
 const { project, index } = Astro.props;
 ---
 <article class:list={["project-card", "accent-" + project.accent]}>
-  <div class="project-cover" aria-label={project.image ? project.name + " artwork" : project.name + " visual"}>
-    {project.image ? (
-      <img src={project.image} alt={project.name + " project artwork"} loading="lazy" decoding="async" />
+  <div class="project-cover" aria-label={project.name + " banner"}>
+    {project.banner ? (
+      <img class="project-banner" src={project.banner} alt={project.name + " banner artwork"} loading="lazy" decoding="async" />
     ) : (
       <div class="project-cover-placeholder" aria-hidden="true">
         <span class="placeholder-orbit"></span>
@@ -23,7 +23,11 @@ const { project, index } = Astro.props;
       <span class:list={["project-status", "status-" + project.status.toLowerCase()]}>{project.statusLabel}</span>
     </div>
     <div class="project-card-heading">
-      <span class="project-monogram" aria-hidden="true">{project.initials}</span>
+      {project.avatar ? (
+        <img class="project-avatar" src={project.avatar} alt={project.name + " avatar"} loading="lazy" decoding="async" />
+      ) : (
+        <span class="project-monogram" aria-hidden="true">{project.initials}</span>
+      )}
       <div><h3>{project.name}</h3><p class="project-description">{project.description}</p></div>
     </div>
     <p class="project-details">{project.details}</p>
