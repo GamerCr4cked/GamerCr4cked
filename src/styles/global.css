@@ -33,8 +33,7 @@ button { font: inherit; }
 /* Navigation */
 .site-header { position: relative; z-index: 20; width: min(1280px,calc(100% - 56px)); height: 86px; margin-inline: auto; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(154,169,184,.16); }
 .brand { display: inline-flex; align-items: center; gap: 12px; }
-.brand-mark { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid rgba(101,232,224,.55); color: var(--paper); font: 800 13px var(--font-mono); letter-spacing: -2px; transform: rotate(-5deg); }
-.brand-mark span { color: var(--cyan); }
+.brand-avatar { display: block; width: 42px; height: 42px; flex: 0 0 42px; object-fit: cover; border: 1px solid rgba(101,232,224,.55); border-radius: 50%; box-shadow: 0 0 22px rgba(101,232,224,.12); }
 .brand-word { color: #dbe5ec; font: 700 11px var(--font-mono); letter-spacing: 1.4px; }
 .brand-period { color: var(--cyan); }
 .site-nav { display: flex; align-items: center; gap: 30px; }
