@@ -1,0 +1,27 @@
+---
+interface Props { active?: string; }
+const { active = "" } = Astro.props;
+const links = [
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about/" },
+  { label: "Projects", href: "/projects/" },
+  { label: "Skills", href: "/skills/" },
+  { label: "Contact", href: "/contact/" },
+];
+---
+<header class="site-header">
+  <a class="brand" href="/" aria-label="GamerCr4cked home">
+    <span class="brand-mark" aria-hidden="true">GC<span>4</span></span>
+    <span class="brand-word">GAMERCR4CKED<span class="brand-period">.</span></span>
+  </a>
+  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+    {links.map((link) => (
+      <a class:list={["nav-link", { "is-active": active === link.label }]} href={link.href}
+        aria-current={active === link.label ? "page" : undefined}>{link.label}</a>
+    ))}
+    <a class="nav-contact" href="/contact/">Let's talk <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>

@@ -1,0 +1,63 @@
+---
+import BaseLayout from "../components/BaseLayout.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+import { projects } from "../data/projects";
+const featuredProjects = projects.filter((project) => project.featured);
+---
+<BaseLayout title="GamerCr4cked — Student Developer & Builder" description="The personal portfolio of GamerCr4cked: a student developer from Bangladesh building websites, Discord bots, desktop tools, and gaming projects." active="Home">
+  <section class="hero-section page-container">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> STUDENT DEVELOPER · BANGLADESH</div>
+      <p class="hero-pretitle">HEY, I'M</p>
+      <h1>Gamer<span>Cr4cked</span><span class="hero-period">.</span></h1>
+      <p class="hero-statement">I turn curiosity into <span>things that work.</span></p>
+      <p class="hero-description">I build websites, Discord bots, desktop apps, and game-related projects. Still learning, still experimenting — and getting better by shipping real things.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="/projects/">Explore my work <span aria-hidden="true">↗</span></a>
+        <a class="button button-secondary" href="/about/">A little about me <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-footnote"><span class="pulse-dot"></span> Usually building something new</div>
+    </div>
+    <div class="hero-visual" aria-label="Decorative code editor illustration">
+      <div class="visual-glow"></div>
+      <div class="code-window">
+        <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>about-me.ts</span><span class="window-lock">GC / 01</span></div>
+        <div class="code-body">
+          <div class="code-line"><span class="line-number">01</span><span><b class="code-purple">const</b> <b class="code-blue">developer</b> = {</span></div>
+          <div class="code-line indent"><span class="line-number">02</span><span><b class="code-cyan">name</b>: <b class="code-green">"GamerCr4cked"</b>,</span></div>
+          <div class="code-line indent"><span class="line-number">03</span><span><b class="code-cyan">basedIn</b>: <b class="code-green">"Bangladesh"</b>,</span></div>
+          <div class="code-line indent"><span class="line-number">04</span><span><b class="code-cyan">interests</b>: [</span></div>
+          <div class="code-line indent-2"><span class="line-number">05</span><span><b class="code-green">"Web development"</b>,</span></div>
+          <div class="code-line indent-2"><span class="line-number">06</span><span><b class="code-green">"Software projects"</b>,</span></div>
+          <div class="code-line indent-2"><span class="line-number">07</span><span><b class="code-green">"Minecraft"</b></span></div>
+          <div class="code-line indent"><span class="line-number">08</span><span>],</span></div>
+          <div class="code-line indent"><span class="line-number">09</span><span><b class="code-cyan">mindset</b>: <b class="code-green">"Learn by building"</b></span></div>
+          <div class="code-line"><span class="line-number">10</span><span>};</span></div>
+          <div class="code-line code-last"><span class="line-number">11</span><span><b class="code-purple">export default</b> developer;<span class="code-caret"></span></span></div>
+        </div>
+        <div class="window-status"><span>●</span> all systems curious <span class="status-right">UTF-8 · TypeScript</span></div>
+      </div>
+      <div class="floating-chip chip-top"><span>✳</span> BUILD / LEARN / REPEAT</div>
+      <div class="floating-chip chip-bottom"><span class="chip-square"></span> 08+ PROJECTS</div>
+      <div class="visual-coordinate">23°N 90°E<br />INDEPENDENTLY BUILT</div>
+    </div>
+  </section>
+  <section class="ticker-band" aria-label="Interests"><div class="ticker-track"><span>WEB DEVELOPMENT</span><i>✳</i><span>DISCORD BOTS</span><i>✳</i><span>DESKTOP APPS</span><i>✳</i><span>MINECRAFT</span><i>✳</i><span>CREATIVE BUILDS</span><i>✳</i></div></section>
+  <section class="section-block page-container">
+    <div class="section-intro"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Projects with a<br /><span>purpose behind them.</span></h2></div><a class="inline-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
+    <div class="featured-grid">{featuredProjects.map((project, index) => <ProjectCard project={project} index={index} />)}</div>
+  </section>
+  <section class="about-band"><div class="page-container about-band-inner">
+    <div class="about-band-label"><p class="eyebrow">02 / THE PERSON BEHIND THE PROJECTS</p><span class="big-index">GC<span>.</span></span></div>
+    <div class="about-band-copy"><h2>Not an expert.<br /><span>Just serious about learning.</span></h2><p>I'm a vocational student from Bangladesh who enjoys figuring out how technology works. I learn by making things, fixing what breaks, and improving projects one step at a time.</p><a class="inline-link" href="/about/">More about me <span aria-hidden="true">↗</span></a></div>
+  </div></section>
+  <section class="section-block page-container focus-section">
+    <div class="section-intro"><div><p class="eyebrow">03 / CURRENT DIRECTION</p><h2>What I'm focused<br /><span>on right now.</span></h2></div><p class="section-side-copy">A snapshot of the areas getting most of my attention.</p></div>
+    <div class="focus-grid">
+      <article class="focus-item"><span>01</span><div><h3>Building better software</h3><p>Learning modern web and desktop development workflows.</p></div><b>↗</b></article>
+      <article class="focus-item"><span>02</span><div><h3>Improving existing projects</h3><p>Polishing features, fixing issues, and keeping finished work reliable.</p></div><b>↗</b></article>
+      <article class="focus-item"><span>03</span><div><h3>Exploring game systems</h3><p>Working on Minecraft systems and a separate game-platform idea.</p></div><b>↗</b></article>
+    </div>
+  </section>
+  <section class="contact-cta"><div class="page-container contact-cta-inner"><div><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make<br /><span>something useful.</span></h2></div><a class="button button-primary" href="/contact/">Get in touch <span aria-hidden="true">↗</span></a></div></section>
+</BaseLayout>
