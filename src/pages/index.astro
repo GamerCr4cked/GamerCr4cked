@@ -21,28 +21,28 @@ const featuredProjects = projects.filter((project) => project.featured);
     <div class="hero-visual" aria-label="Decorative code editor illustration">
       <div class="visual-glow"></div>
       <div class="code-window">
-        <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>about-me.ts</span><span class="window-lock">GC / 01</span></div>
+        <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>About.java</span><span class="window-lock">GC / 01</span></div>
         <div class="code-body">
-          <div class="code-line"><span class="line-number">01</span><span><b class="code-purple">const</b> <b class="code-blue">developer</b> = &#123;</span></div>
-          <div class="code-line indent"><span class="line-number">02</span><span><b class="code-cyan">name</b>: <b class="code-green">"GamerCr4cked"</b>,</span></div>
-          <div class="code-line indent"><span class="line-number">03</span><span><b class="code-cyan">basedIn</b>: <b class="code-green">"Bangladesh"</b>,</span></div>
-          <div class="code-line indent"><span class="line-number">04</span><span><b class="code-cyan">interests</b>: [</span></div>
-          <div class="code-line indent-2"><span class="line-number">05</span><span><b class="code-green">"Web development"</b>,</span></div>
-          <div class="code-line indent-2"><span class="line-number">06</span><span><b class="code-green">"Software projects"</b>,</span></div>
-          <div class="code-line indent-2"><span class="line-number">07</span><span><b class="code-green">"Minecraft"</b></span></div>
-          <div class="code-line indent"><span class="line-number">08</span><span>],</span></div>
-          <div class="code-line indent"><span class="line-number">09</span><span><b class="code-cyan">mindset</b>: <b class="code-green">"Learn by building"</b></span></div>
-          <div class="code-line"><span class="line-number">10</span><span>&#125;;</span></div>
-          <div class="code-line code-last"><span class="line-number">11</span><span><b class="code-purple">export default</b> developer;<span class="code-caret"></span></span></div>
+          <div class="code-line"><span class="line-number">01</span><span><b class="code-purple">public class</b> <b class="code-blue">About</b> &#123;</span></div>
+          <div class="code-line indent"><span class="line-number">02</span><span><b class="code-purple">private static final</b> String NAME = <b class="code-green">"GamerCr4cked"</b>;</span></div>
+          <div class="code-line indent"><span class="line-number">03</span><span><b class="code-purple">private static final</b> String LOCATION = <b class="code-green">"Bangladesh"</b>;</span></div>
+          <div class="code-line indent"><span class="line-number">04</span><span><b class="code-purple">private static final</b> String[] INTERESTS = &#123;</span></div>
+          <div class="code-line indent-2"><span class="line-number">05</span><span><b class="code-green">"Java &amp; plugin development"</b>,</span></div>
+          <div class="code-line indent-2"><span class="line-number">06</span><span><b class="code-green">"Minecraft systems"</b>,</span></div>
+          <div class="code-line indent-2"><span class="line-number">07</span><span><b class="code-green">"Web development"</b></span></div>
+          <div class="code-line indent"><span class="line-number">08</span><span>&#125;;</span></div>
+          <div class="code-line indent"><span class="line-number">09</span><span><b class="code-purple">private static final</b> String MINDSET = <b class="code-green">"Learn by building"</b>;</span></div>
+          <div class="code-line"><span class="line-number">10</span><span>&#125;</span></div>
+          <div class="code-line code-last"><span class="line-number">11</span><span><b class="code-purple"> // Always learning, always building.</b><span class="code-caret"></span></span></div>
         </div>
-        <div class="window-status"><span>●</span> all systems curious <span class="status-right">UTF-8 · TypeScript</span></div>
+        <div class="window-status"><span>●</span> all systems curious <span class="status-right">UTF-8 · Java</span></div>
       </div>
       <div class="floating-chip chip-top"><span>✳</span> BUILD / LEARN / REPEAT</div>
       <div class="floating-chip chip-bottom"><span class="chip-square"></span> 08+ PROJECTS</div>
       <div class="visual-coordinate">23°N 90°E<br />INDEPENDENTLY BUILT</div>
     </div>
   </section>
-  <section class="ticker-band" aria-label="Interests"><div class="ticker-track"><span>WEB DEVELOPMENT</span><i>✳</i><span>DISCORD BOTS</span><i>✳</i><span>DESKTOP APPS</span><i>✳</i><span>MINECRAFT</span><i>✳</i><span>CREATIVE BUILDS</span><i>✳</i></div></section>
+  <section class="ticker-band" aria-label="Interests"><div class="ticker-track"><span>WEB DEVELOPMENT</span><i>✳</i><span>DISCORD BOTS</span><i>✳</i><span>DESKTOP APPS</span><i>✳</i><span>MINECRAFT</span><i>✳</i><span>JAVA PLUGINS</span><i>✳</i><span>CREATIVE BUILDS</span><i>✳</i></div></section>
   <section class="section-block page-container">
     <div class="section-intro"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Projects with a<br /><span>purpose behind them.</span></h2></div><a class="inline-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
     <div class="featured-grid">{featuredProjects.map((project, index) => <ProjectCard project={project} index={index} />)}</div>
@@ -56,7 +56,7 @@ const featuredProjects = projects.filter((project) => project.featured);
     <div class="focus-grid">
       <article class="focus-item"><span>01</span><div><h3>Building better software</h3><p>Learning modern web and desktop development workflows.</p></div><b>↗</b></article>
       <article class="focus-item"><span>02</span><div><h3>Improving existing projects</h3><p>Polishing features, fixing issues, and keeping finished work reliable.</p></div><b>↗</b></article>
-      <article class="focus-item"><span>03</span><div><h3>Exploring game systems</h3><p>Working on Minecraft systems and a separate game-platform idea.</p></div><b>↗</b></article>
+      <article class="focus-item"><span>03</span><div><h3>Exploring game systems</h3><p>Building Minecraft systems, exploring Java plugin development, and working on a separate game-platform idea.</p></div><b>↗</b></article>
     </div>
   </section>
   <section class="contact-cta"><div class="page-container contact-cta-inner"><div><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make<br /><span>something useful.</span></h2></div><a class="button button-primary" href="/contact/">Get in touch <span aria-hidden="true">↗</span></a></div></section>
