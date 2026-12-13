@@ -4,19 +4,35 @@ interface Props { project: Project; index: number; }
 const { project, index } = Astro.props;
 ---
 <article class:list={["project-card", "accent-" + project.accent]}>
-  <div class="project-card-top">
-    <span class="project-index">0{index + 1} / {project.category}</span>
-    <span class:list={["project-status", "status-" + project.status.toLowerCase()]}>{project.statusLabel}</span>
+  <div class="project-cover" aria-label={project.image ? project.name + " artwork" : project.name + " visual"}>
+    {project.image ? (
+      <img src={project.image} alt={project.name + " project artwork"} loading="lazy" decoding="async" />
+    ) : (
+      <div class="project-cover-placeholder" aria-hidden="true">
+        <span class="placeholder-orbit"></span>
+        <strong>{project.initials}</strong>
+        <small>GAMERCR4CKED / PROJECT {String(index + 1).padStart(2, "0")}</small>
+      </div>
+    )}
+    <span class="project-cover-shade" aria-hidden="true"></span>
+    <span class="project-cover-label">{project.category}</span>
   </div>
-  <div class="project-card-heading">
-    <span class="project-monogram" aria-hidden="true">{project.initials}</span>
-    <div><h3>{project.name}</h3><p class="project-description">{project.description}</p></div>
-  </div>
-  <p class="project-details">{project.details}</p>
-  <div class="tag-list">{project.stack.map((item) => <span class="tag">{item}</span>)}</div>
-  <div class="project-actions">
-    {project.repository && <a href={project.repository} target="_blank" rel="noreferrer">Source code <span aria-hidden="true">↗</span></a>}
-    {project.website && <a href={project.website} target="_blank" rel="noreferrer">Visit project <span aria-hidden="true">↗</span></a>}
-    {!project.repository && !project.website && <span class="private-note">Personal experiment</span>}
+  <div class="project-card-content">
+    <div class="project-card-top">
+      <span class="project-index">PROJECT / {String(index + 1).padStart(2, "0")}</span>
+      <span class:list={["project-status", "status-" + project.status.toLowerCase()]}>{project.statusLabel}</span>
+    </div>
+    <div class="project-card-heading">
+      <span class="project-monogram" aria-hidden="true">{project.initials}</span>
+      <div><h3>{project.name}</h3><p class="project-description">{project.description}</p></div>
+    </div>
+    <p class="project-details">{project.details}</p>
+    <div class="tag-list">{project.stack.map((item) => <span class="tag">{item}</span>)}</div>
+    <div class="project-actions">
+      {project.repository && <a class="project-action" href={project.repository} target="_blank" rel="noopener noreferrer">View public repository <span aria-hidden="true">↗</span></a>}
+      {project.website && <a class="project-action project-action-secondary" href={project.website} target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a>}
+      {!project.repository && project.sourcePrivate && <span class="private-note"><span aria-hidden="true">◈</span> Source repository is private</span>}
+      {!project.repository && !project.sourcePrivate && !project.website && <span class="private-note">No public repository</span>}
+    </div>
   </div>
 </article>
