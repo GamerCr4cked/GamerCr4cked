@@ -31,7 +31,7 @@ const { project, index } = Astro.props;
       <div class="min-w-0"><h3 class="mb-[5px] text-[25px] font-semibold leading-[1.2] tracking-[-.9px]">{project.name}</h3><p class="project-description m-0 text-xs leading-[1.75] text-[#c5d0d9]">{project.description}</p></div>
     </div>
     <p class="project-details mb-[18px] text-xs leading-[1.9] text-muted">{project.details}</p>
-    <div class="tag-list flex flex-wrap gap-[7px] pt-1">{project.stack.map((item) => <span class="tag">{item}</span>)}</div>
+    <div class="tag-list mt-auto flex flex-wrap gap-[7px] pt-1">{project.stack.map((item) => <span class="tag">{item}</span>)}</div>
     <div class="project-actions mt-5 flex flex-wrap items-center gap-[9px] border-t border-white/10 pt-4">
       {project.repository && <a class="project-action" href={project.repository} target="_blank" rel="noopener noreferrer">View public repository <span aria-hidden="true">↗</span></a>}
       {project.website && <a class="project-action project-action-secondary" href={project.website} target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a>}
