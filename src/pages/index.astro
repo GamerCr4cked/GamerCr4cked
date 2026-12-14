@@ -5,7 +5,7 @@ import { projects } from "../data/projects";
 const featuredProjects = projects.filter((project) => project.featured);
 ---
 <BaseLayout title="GamerCr4cked — Student Developer & Builder" description="The personal portfolio of GamerCr4cked: a student developer from Bangladesh building websites, Discord bots, desktop tools, and gaming projects." active="Home">
-  <section class="hero-section page-container mx-auto w-[min(var(--content),calc(100%-56px))] max-[760px]:w-[min(calc(100%-40px),var(--content))] max-[420px]:w-[calc(100%-32px)]">
+  <section class="hero-section page-container mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)]">
     <div class="hero-copy">
       <div class="eyebrow"><span class="eyebrow-dot"></span> STUDENT DEVELOPER · BANGLADESH</div>
       <p class="hero-pretitle">HEY, I'M</p>
@@ -43,15 +43,15 @@ const featuredProjects = projects.filter((project) => project.featured);
     </div>
   </section>
   <section class="ticker-band" aria-label="Interests"><div class="ticker-track"><span>WEB DEVELOPMENT</span><i>✳</i><span>DISCORD BOTS</span><i>✳</i><span>DESKTOP APPS</span><i>✳</i><span>MINECRAFT</span><i>✳</i><span>JAVA PLUGINS</span><i>✳</i><span>CREATIVE BUILDS</span><i>✳</i></div></section>
-  <section class="section-block page-container mx-auto w-[min(var(--content),calc(100%-56px))] max-[760px]:w-[min(calc(100%-40px),var(--content))] max-[420px]:w-[calc(100%-32px)] py-28 max-[760px]:py-[78px]">
+  <section class="section-block page-container mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] py-28 max-[760px]:py-[78px]">
     <div class="section-intro mb-[38px] flex items-end justify-between gap-7 max-[760px]:items-start max-[760px]:flex-col"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Projects with a<br /><span>purpose behind them.</span></h2></div><a class="inline-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
     <div class="featured-grid">{featuredProjects.map((project, index) => <ProjectCard project={project} index={index} />)}</div>
   </section>
-  <section class="about-band"><div class="page-container about-band-inner mx-auto w-[min(var(--content),calc(100%-56px))] max-[760px]:w-[min(calc(100%-40px),var(--content))] max-[420px]:w-[calc(100%-32px)]">
+  <section class="about-band"><div class="page-container about-band-inner mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)]">
     <div class="about-band-label"><p class="eyebrow">02 / THE PERSON BEHIND THE PROJECTS</p><span class="big-index">GC<span>.</span></span></div>
     <div class="about-band-copy"><h2>Not an expert.<br /><span>Just serious about learning.</span></h2><p>I'm a vocational student from Bangladesh who enjoys figuring out how technology works. I learn by making things, fixing what breaks, and improving projects one step at a time.</p><a class="inline-link" href="/about/">More about me <span aria-hidden="true">↗</span></a></div>
   </div></section>
-  <section class="section-block page-container focus-section mx-auto w-[min(var(--content),calc(100%-56px))] max-[760px]:w-[min(calc(100%-40px),var(--content))] max-[420px]:w-[calc(100%-32px)] py-28 max-[760px]:py-[78px]">
+  <section class="section-block page-container focus-section mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] py-28 max-[760px]:py-[78px]">
     <div class="section-intro mb-[38px] flex items-end justify-between gap-7 max-[760px]:items-start max-[760px]:flex-col"><div><p class="eyebrow">03 / CURRENT DIRECTION</p><h2>What I'm focused<br /><span>on right now.</span></h2></div><p class="section-side-copy">A snapshot of the areas getting most of my attention.</p></div>
     <div class="focus-grid">
       <article class="focus-item"><span>01</span><div><h3>Building better software</h3><p>Learning modern web and desktop development workflows.</p></div><b>↗</b></article>
@@ -59,5 +59,5 @@ const featuredProjects = projects.filter((project) => project.featured);
       <article class="focus-item"><span>03</span><div><h3>Exploring game systems</h3><p>Building Minecraft systems, exploring Java plugin development, and working on a separate game-platform idea.</p></div><b>↗</b></article>
     </div>
   </section>
-  <section class="contact-cta"><div class="page-container contact-cta-inner mx-auto w-[min(var(--content),calc(100%-56px))] max-[760px]:w-[min(calc(100%-40px),var(--content))] max-[420px]:w-[calc(100%-32px)]"><div><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make<br /><span>something useful.</span></h2></div><a class="button button-primary" href="/contact/">Get in touch <span aria-hidden="true">↗</span></a></div></section>
+  <section class="contact-cta"><div class="page-container contact-cta-inner mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)]"><div><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make<br /><span>something useful.</span></h2></div><a class="button button-primary" href="/contact/">Get in touch <span aria-hidden="true">↗</span></a></div></section>
 </BaseLayout>
