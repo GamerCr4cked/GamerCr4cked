@@ -6,12 +6,12 @@ import { projects } from "../../data/projects";
 <BaseLayout title="Projects — GamerCr4cked" description="Explore Discord bots, web projects, desktop software, Minecraft systems, and experiments built by GamerCr4cked." active="Projects">
   <section class="page-hero page-container mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] border-b border-line py-[104px] pb-[68px] max-[760px]:py-[75px] max-[760px]:pb-[52px]">
     <p class="eyebrow">WORK / 02</p><h1>Things I've built.<br /><span>Things I'm building.</span></h1>
-    <p class="page-lead">A collection of projects across software, web development, Discord, and gaming. Some are complete, some are being reworked, and some are still taking shape.</p>
+    <p class="page-lead max-w-[690px] text-[15px] leading-[1.9] text-muted">A collection of projects across software, web development, Discord, and gaming. Some are complete, some are being reworked, and some are still taking shape.</p>
     <div class="project-summary-stats mt-10 flex gap-[50px] max-[760px]:gap-6"><div><strong>08</strong><span>PROJECTS SHOWN</span></div><div><strong>03</strong><span>COMPLETED BOTS</span></div><div><strong>∞</strong><span>THINGS TO LEARN</span></div></div>
   </section>
   <section class="section-block page-container projects-section mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] py-28 max-[760px]:py-[78px]">
     <div class="section-intro mb-[38px] flex items-end justify-between gap-7 max-[760px]:items-start max-[760px]:flex-col"><div><p class="eyebrow">PROJECT INDEX</p><h2>Made to be used,<br /><span>not just displayed.</span></h2></div><p class="section-side-copy">Project status is listed honestly. Completed projects may still receive maintenance, while active projects are not presented as finished.</p></div>
-    <div class="projects-grid">{projects.map((project, index) => <ProjectCard project={project} index={index} />)}</div>
+    <div class="projects-grid grid grid-cols-2 gap-[15px] max-[760px]:grid-cols-1">{projects.map((project, index) => <ProjectCard project={project} index={index} />)}</div>
   </section>
   <section class="soft-section"><div class="page-container project-note mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] py-[78px]"><p class="eyebrow">A NOTE ON PROGRESS</p><h2>Shipping is important.<br /><span>Maintaining is part of it.</span></h2><p>I keep completed projects available and maintain them when needed. New features and experiments stay marked as in progress until they are actually ready.</p></div></section>
 </BaseLayout>
