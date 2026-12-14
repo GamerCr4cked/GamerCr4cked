@@ -26,7 +26,7 @@ const { project, index } = Astro.props;
       {project.avatar ? (
         <img class="project-avatar block h-[52px] w-[52px] shrink-0 rounded-[15px] border border-cyan/25 bg-[#0a1421] object-cover" src={project.avatar} alt={project.name + " avatar"} loading="lazy" decoding="async" />
       ) : (
-        <span class="project-monogram grid h-[52px] w-[52px] shrink-0 place-items-center rounded-[15px] border border-cyan/30 bg-cyan/10 font-mono text-sm font-bold text-cyan" aria-hidden="true">{project.initials}</span>
+        <span class:list={["project-monogram grid h-[52px] w-[52px] shrink-0 place-items-center rounded-[15px] border font-mono text-sm font-bold", { "border-cyan/30 bg-cyan/10 text-cyan": project.accent === "cyan", "border-violet/30 bg-violet/10 text-violet": project.accent === "violet", "border-lime/30 bg-lime/10 text-lime": project.accent === "lime", "border-blue/30 bg-blue/10 text-blue": project.accent === "blue" }] } aria-hidden="true">{project.initials}</span>
       )}
       <div class="min-w-0"><h3 class="mb-[5px] text-[25px] font-semibold leading-[1.2] tracking-[-.9px]">{project.name}</h3><p class="project-description m-0 text-xs leading-[1.75] text-[#c5d0d9]">{project.description}</p></div>
     </div>
