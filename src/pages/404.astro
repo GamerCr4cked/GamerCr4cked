@@ -2,10 +2,10 @@
 import BaseLayout from "../components/BaseLayout.astro";
 ---
 <BaseLayout title="Page not found — GamerCr4cked" description="The page you requested could not be found.">
-  <section class="not-found page-container flex min-h-[65vh] flex-col items-start justify-center py-20">
+  <section class="not-found page-container mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] flex min-h-[65vh] flex-col items-start justify-center py-20">
     <p class="eyebrow">404 / NOT FOUND</p>
     <h1 class="my-5 text-[clamp(52px,8vw,90px)] leading-none tracking-[-5px]">That page<br /><span>doesn't exist.</span></h1>
-    <p class="page-lead">The link may be outdated, or the page may have moved.</p>
+    <p class="page-lead max-w-[690px] text-[15px] leading-[1.9] text-muted">The link may be outdated, or the page may have moved.</p>
     <a class="button button-primary mt-5 inline-flex min-h-[50px] items-center justify-center gap-[18px] rounded-full bg-cyan px-[22px] text-xs font-bold text-ink transition-transform hover:-translate-y-0.5" href="/">Back to home <span aria-hidden="true">↗</span></a>
   </section>
 </BaseLayout>
