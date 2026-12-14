@@ -7,8 +7,8 @@ import BaseLayout from "../../components/BaseLayout.astro";
     <p class="page-lead">I'm GamerCr4cked — a student from Bangladesh who likes understanding how things work, then trying to build something with that knowledge.</p>
     <div class="page-hero-meta"><span>BASED IN BANGLADESH</span><span>LEARNING THROUGH PROJECTS</span><span>ONLINE AS GAMERCR4CKED</span></div>
   </section>
-  <section class="section-block page-container about-profile mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] py-28 max-[760px]:py-[78px]">
-    <div class="profile-aside"><img class="profile-avatar" src="/images/gamercr4cked.png" alt="GamerCr4cked avatar" width="190" height="190" /><p class="eyebrow">A QUICK INTRODUCTION</p><p class="profile-caption">Student · Developer in learning · Creator</p></div>
+  <section class="section-block page-container about-profile mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] py-28 max-[760px]:py-[78px] grid grid-cols-[.7fr_1.3fr] gap-20 max-[760px]:grid-cols-1 max-[760px]:gap-[38px]">
+    <div class="profile-aside flex flex-col items-start"><img class="profile-avatar mb-7 block h-[190px] w-[190px] rounded-[28px] border border-cyan/50 bg-[#0a1421] object-cover shadow-[0_0_70px_rgba(101,232,224,.1)]" src="/images/gamercr4cked.png" alt="GamerCr4cked avatar" width="190" height="190" /><p class="eyebrow">A QUICK INTRODUCTION</p><p class="profile-caption">Student · Developer in learning · Creator</p></div>
     <div class="profile-copy"><h2>I like the process as much as the result.</h2>
       <p>My main interest is technology. I enjoy building websites, working with code, experimenting with desktop software, and exploring the systems behind games. Java plugin development is another interest of mine — especially creating custom Minecraft server features. I don't consider myself an expert; I'm still learning the fundamentals and improving through practical work.</p>
       <p>Over time, that curiosity has turned into several real projects: Discord bots, a reading platform, desktop software, local AI experiments, and Minecraft systems. Each one has taught me something different about planning, implementation, debugging, and maintenance.</p>
@@ -17,15 +17,15 @@ import BaseLayout from "../../components/BaseLayout.astro";
   </section>
   <section class="soft-section"><div class="page-container mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)]">
     <div class="section-intro mb-[38px] flex items-end justify-between gap-7 max-[760px]:items-start max-[760px]:flex-col"><div><p class="eyebrow">WHAT I ENJOY</p><h2>Different interests.<br /><span>One curious mind.</span></h2></div></div>
-    <div class="interest-grid">
-      <article class="interest-card"><span class="interest-icon">⌘</span><span class="interest-number">01 / TECHNOLOGY</span><h3>Building software</h3><p>Websites, bots, desktop apps, and learning how different tools fit together.</p></article>
-      <article class="interest-card"><span class="interest-icon">▦</span><span class="interest-number">02 / GAMES</span><h3>Minecraft systems</h3><p>Server setup, custom gameplay ideas, plugin ecosystems, and multiplayer experiences.</p></article>
-      <article class="interest-card"><span class="interest-icon">文</span><span class="interest-number">03 / STORIES</span><h3>Anime & light novels</h3><p>Enjoying stories, reading, and exploring different languages and formats.</p></article>
+    <div class="interest-grid grid grid-cols-2 gap-[14px] max-[760px]:grid-cols-1">
+      <article class="interest-card min-h-[235px] rounded-[24px] border border-line bg-gradient-to-br from-[#141f2d]/80 to-[#0a1019]/80 p-6"><span class="interest-icon">⌘</span><span class="interest-number">01 / TECHNOLOGY</span><h3>Building software</h3><p>Websites, bots, desktop apps, and learning how different tools fit together.</p></article>
+      <article class="interest-card min-h-[235px] rounded-[24px] border border-line bg-gradient-to-br from-[#141f2d]/80 to-[#0a1019]/80 p-6"><span class="interest-icon">▦</span><span class="interest-number">02 / GAMES</span><h3>Minecraft systems</h3><p>Server setup, custom gameplay ideas, plugin ecosystems, and multiplayer experiences.</p></article>
+      <article class="interest-card min-h-[235px] rounded-[24px] border border-line bg-gradient-to-br from-[#141f2d]/80 to-[#0a1019]/80 p-6"><span class="interest-icon">文</span><span class="interest-number">03 / STORIES</span><h3>Anime & light novels</h3><p>Enjoying stories, reading, and exploring different languages and formats.</p></article>
     </div>
   </div></section>
   <section class="section-block page-container mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] py-28 max-[760px]:py-[78px]">
     <div class="section-intro mb-[38px] flex items-end justify-between gap-7 max-[760px]:items-start max-[760px]:flex-col"><div><p class="eyebrow">HOW I WORK</p><h2>My approach is<br /><span>simple on purpose.</span></h2></div></div>
-    <div class="process-list">
+    <div class="process-list border-t border-line">
       <div><span>01</span><h3>Start with a real problem or idea.</h3><p>Understand what the project should actually do before adding features.</p></div>
       <div><span>02</span><h3>Build a working foundation.</h3><p>Choose tools that fit the project and keep the structure understandable.</p></div>
       <div><span>03</span><h3>Test, fix, and improve.</h3><p>Look for the parts that are confusing, unreliable, or unfinished.</p></div>
