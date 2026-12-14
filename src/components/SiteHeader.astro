@@ -9,19 +9,19 @@ const links = [
   { label: "Contact", href: "/contact/" },
 ];
 ---
-<header class="site-header relative z-20 mx-auto flex h-[86px] w-[min(1280px,calc(100%_-_56px))] items-center justify-between border-b border-white/15 max-md:sticky max-md:w-[calc(100%_-_40px)] max-md:h-[74px]">
+<header class="site-header relative z-20 mx-auto flex h-[86px] w-[min(1280px,calc(100%_-_56px))] items-center justify-between border-b border-white/15 max-[760px]:sticky max-[760px]:w-[calc(100%_-_40px)] max-[760px]:h-[74px]">
   <a class="brand inline-flex items-center gap-3" href="/" aria-label="GamerCr4cked home">
     <img class="brand-avatar block h-[42px] w-[42px] shrink-0 rounded-full border border-cyan/50 object-cover shadow-[0_0_22px_rgba(101,232,224,.12)]" src="/images/gamercr4cked.png" alt="" width="42" height="42" />
     <span class="brand-word font-mono text-[11px] font-bold tracking-[1.4px] text-[#dbe5ec]">GAMERCR4CKED<span class="brand-period text-cyan">.</span></span>
   </a>
-  <button class="menu-toggle hidden h-[42px] w-[42px] flex-col items-center justify-center gap-1.5 rounded-[14px] border border-line bg-transparent transition-colors hover:border-cyan hover:bg-cyan/10 max-md:flex" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
+  <button class="menu-toggle hidden h-[42px] w-[42px] flex-col items-center justify-center gap-1.5 rounded-[14px] border border-line bg-transparent transition-colors hover:border-cyan hover:bg-cyan/10 max-[760px]:flex" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
     <span class="h-px w-[17px] bg-cyan transition-transform"></span><span class="h-px w-[17px] bg-cyan transition-transform"></span>
   </button>
-  <nav class="site-nav flex items-center gap-[30px] max-md:absolute max-md:left-[-20px] max-md:right-[-20px] max-md:top-[73px] max-md:hidden max-md:items-stretch max-md:gap-0 max-md:border-b max-md:border-line max-md:bg-[#0c131d] max-md:px-5 max-md:pb-5 max-md:pt-3" id="primary-navigation" aria-label="Primary navigation">
+  <nav class="site-nav flex items-center gap-[30px] max-[760px]:absolute max-[760px]:left-[-20px] max-[760px]:right-[-20px] max-[760px]:top-[73px] max-[760px]:hidden max-[760px]:items-stretch max-[760px]:gap-0 max-[760px]:border-b max-[760px]:border-line max-[760px]:bg-[#0c131d] max-[760px]:px-5 max-[760px]:pb-5 max-[760px]:pt-3" id="primary-navigation" aria-label="Primary navigation">
     {links.map((link) => (
       <a class:list={["nav-link text-xs text-[#a8b5c1] transition-colors hover:text-cyan", { "is-active": active === link.label }]} href={link.href}
         aria-current={active === link.label ? "page" : undefined}>{link.label}</a>
     ))}
-    <a class="nav-contact rounded-full border border-cyan/40 bg-cyan/5 px-[15px] py-2.5 text-xs text-paper transition-colors hover:border-cyan hover:bg-cyan/10 max-md:mt-3 max-md:text-center" href="/contact/">Let's talk <span aria-hidden="true">↗</span></a>
+    <a class="nav-contact rounded-full border border-cyan/40 bg-cyan/5 px-[15px] py-2.5 text-xs text-paper transition-colors hover:border-cyan hover:bg-cyan/10 max-[760px]:mt-3 max-[760px]:text-center" href="/contact/">Let's talk <span aria-hidden="true">↗</span></a>
   </nav>
 </header>
