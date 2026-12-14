@@ -19,27 +19,27 @@ const featuredProjects = projects.filter((project) => project.featured);
       <div class="hero-footnote mt-[35px] flex items-center gap-2.5 font-mono text-[10px] text-[#80909e]"><span class="pulse-dot h-[7px] w-[7px] shrink-0 rounded-full bg-cyan shadow-[0_0_13px_rgba(101,232,224,.8)]"></span> Usually building something new</div>
     </div>
     <div class="hero-visual relative grid min-h-[430px] place-items-center max-[980px]:scale-[.94] max-[760px]:mt-2 max-[760px]:min-h-[390px] max-[760px]:scale-100 max-[420px]:min-h-[340px]" aria-label="Decorative code editor illustration">
-      <div class="visual-glow"></div>
+      <div class="visual-glow absolute h-[320px] w-[320px] rounded-full bg-[rgba(38,205,193,.12)] blur-[80px]"></div>
       <div class="code-window relative z-[1] w-full max-w-[480px] overflow-hidden rounded-[22px] border border-[#314252] bg-[#0f1722]/95 shadow-[0_35px_90px_rgba(0,0,0,.4)] max-[760px]:max-w-[490px]">
-        <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>About.java</span><span class="window-lock">GC / 01</span></div>
+        <div class="window-bar flex h-[43px] items-center justify-between border-b border-[#263341] px-[14px] font-mono text-[10px] text-[#8494a3]"><div class="window-dots flex gap-[5px]"><i class="h-[7px] w-[7px] rounded-full bg-[#ff7777]"></i><i class="h-[7px] w-[7px] rounded-full bg-[#e8c36c]"></i><i class="h-[7px] w-[7px] rounded-full bg-[#75d8a3]"></i></div><span>About.java</span><span class="window-lock">GC / 01</span></div>
         <div class="code-body overflow-hidden px-3 pb-[22px] pt-[21px] max-[420px]:px-[5px]">
-          <div class="code-line"><span class="line-number">01</span><span><b class="code-purple">public class</b> <b class="code-blue">About</b> &#123;</span></div>
-          <div class="code-line indent"><span class="line-number">02</span><span><b class="code-purple">private static final</b> String NAME = <b class="code-green">"GamerCr4cked"</b>;</span></div>
+          <div class="code-line flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number w-[18px] shrink-0 text-right text-[#506171]">01</span><span><b class="code-purple">public class</b> <b class="code-blue">About</b> &#123;</span></div>
+          <div class="code-line indent flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number">02</span><span><b class="code-purple">private static final</b> String NAME = <b class="code-green">"GamerCr4cked"</b>;</span></div>
           <div class="code-line indent"><span class="line-number">03</span><span><b class="code-purple">private static final</b> String LOCATION = <b class="code-green">"Bangladesh"</b>;</span></div>
           <div class="code-line indent"><span class="line-number">04</span><span><b class="code-purple">private static final</b> String[] INTERESTS = &#123;</span></div>
-          <div class="code-line indent-2"><span class="line-number">05</span><span><b class="code-green">"Java &amp; plugin development"</b>,</span></div>
+          <div class="code-line indent-2 flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number">05</span><span><b class="code-green">"Java &amp; plugin development"</b>,</span></div>
           <div class="code-line indent-2"><span class="line-number">06</span><span><b class="code-green">"Minecraft systems"</b>,</span></div>
           <div class="code-line indent-2"><span class="line-number">07</span><span><b class="code-green">"Web development"</b></span></div>
           <div class="code-line indent"><span class="line-number">08</span><span>&#125;;</span></div>
           <div class="code-line indent"><span class="line-number">09</span><span><b class="code-purple">private static final</b> String MINDSET = <b class="code-green">"Learn by building"</b>;</span></div>
           <div class="code-line"><span class="line-number">10</span><span>&#125;</span></div>
-          <div class="code-line code-last"><span class="line-number">11</span><span><b class="code-purple"> // Always learning, always building.</b><span class="code-caret"></span></span></div>
+          <div class="code-line code-last"><span class="line-number">11</span><span><b class="code-purple"> // Always learning, always building.</b><span class="code-caret ml-[5px] inline-block h-[13px] w-[6px] align-[-2px] bg-cyan"></span></span></div>
         </div>
         <div class="window-status flex justify-between border-t border-[#263341] px-[14px] py-2.5 font-mono text-[9px] text-[#8c9aa8]"><span>●</span> all systems curious <span class="status-right">UTF-8 · Java</span></div>
       </div>
-      <div class="floating-chip chip-top"><span>✳</span> BUILD / LEARN / REPEAT</div>
-      <div class="floating-chip chip-bottom"><span class="chip-square"></span> 08+ PROJECTS</div>
-      <div class="visual-coordinate">23°N 90°E<br />INDEPENDENTLY BUILT</div>
+      <div class="floating-chip chip-top absolute z-[2] flex items-center gap-[9px] rounded-full border border-[#344452] bg-[#121c28] px-[13px] py-2.5 font-mono text-[9px] tracking-[.7px] text-[#c0ccd6] shadow-[0_12px_35px_rgba(0,0,0,.2)]"><span>✳</span> BUILD / LEARN / REPEAT</div>
+      <div class="floating-chip chip-bottom absolute z-[2] flex items-center gap-[9px] rounded-full border border-[#344452] bg-[#121c28] px-[13px] py-2.5 font-mono text-[9px] tracking-[.7px] text-[#c0ccd6] shadow-[0_12px_35px_rgba(0,0,0,.2)]"><span class="chip-square h-[7px] w-[7px] bg-violet"></span> 08+ PROJECTS</div>
+      <div class="visual-coordinate absolute bottom-0 right-0 text-right font-mono text-[8px] leading-[1.8] tracking-[1px] text-[#536574]">23°N 90°E<br />INDEPENDENTLY BUILT</div>
     </div>
   </section>
   <section class="ticker-band" aria-label="Interests"><div class="ticker-track flex min-h-[68px] w-max items-center gap-8 px-7 font-mono text-[10px] tracking-[1.4px] text-[#b9c5cf]"><span>WEB DEVELOPMENT</span><i>✳</i><span>DISCORD BOTS</span><i>✳</i><span>DESKTOP APPS</span><i>✳</i><span>MINECRAFT</span><i>✳</i><span>JAVA PLUGINS</span><i>✳</i><span>CREATIVE BUILDS</span><i>✳</i></div></section>
