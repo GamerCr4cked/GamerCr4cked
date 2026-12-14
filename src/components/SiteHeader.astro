@@ -19,7 +19,7 @@ const links = [
   </button>
   <nav class="site-nav flex items-center gap-[30px] max-[760px]:absolute max-[760px]:left-[-20px] max-[760px]:right-[-20px] max-[760px]:top-[73px] max-[760px]:hidden max-[760px]:items-stretch max-[760px]:gap-0 max-[760px]:border-b max-[760px]:border-line max-[760px]:bg-[#0c131d] max-[760px]:px-5 max-[760px]:pb-5 max-[760px]:pt-3" id="primary-navigation" aria-label="Primary navigation">
     {links.map((link) => (
-      <a class:list={["nav-link text-xs text-[#a8b5c1] transition-colors hover:text-cyan", { "is-active": active === link.label }]} href={link.href}
+      <a class:list={["nav-link px-0 py-0 text-xs text-[#a8b5c1] transition-colors hover:text-cyan max-[760px]:border-b max-[760px]:border-white/10 max-[760px]:px-[5px] max-[760px]:py-[13px]", { "is-active": active === link.label }]} href={link.href}
         aria-current={active === link.label ? "page" : undefined}>{link.label}</a>
     ))}
     <a class="nav-contact rounded-full border border-cyan/40 bg-cyan/5 px-[15px] py-2.5 text-xs text-paper transition-colors hover:border-cyan hover:bg-cyan/10 max-[760px]:mt-3 max-[760px]:text-center" href="/contact/">Let's talk <span aria-hidden="true">↗</span></a>
