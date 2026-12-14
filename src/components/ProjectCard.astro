@@ -35,7 +35,7 @@ const { project, index } = Astro.props;
     <div class="project-actions mt-5 flex flex-wrap items-center gap-[9px] border-t border-white/10 pt-4">
       {project.repository && <a class="project-action inline-flex min-h-[37px] items-center gap-[9px] rounded-full border border-cyan/25 bg-cyan/5 px-[13px] text-[10px] font-semibold text-[#8df4ed] transition duration-300 hover:-translate-y-0.5 hover:border-cyan/55 hover:bg-cyan/10" href={project.repository} target="_blank" rel="noopener noreferrer">View public repository <span aria-hidden="true">↗</span></a>}
       {project.website && <a class="project-action project-action-secondary inline-flex min-h-[37px] items-center gap-[9px] rounded-full border border-white/10 bg-white/[.025] px-[13px] text-[10px] font-semibold text-[#d1dde6] transition duration-300 hover:-translate-y-0.5 hover:border-violet/50 hover:bg-violet/10" href={project.website} target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a>}
-      {!project.repository && project.sourcePrivate && <span class="private-note inline-flex min-h-[34px] items-center gap-2 font-mono text-[9px] tracking-[.35px] text-[#8999a8]"><span aria-hidden="true">◈</span> Source repository is private</span>}
+      {!project.repository && project.sourcePrivate && <span class="private-note inline-flex min-h-[34px] items-center gap-2 font-mono text-[9px] tracking-[.35px] text-[#8999a8]"><span class="text-violet text-xs" aria-hidden="true">◈</span> Source repository is private</span>}
       {!project.repository && !project.sourcePrivate && !project.website && <span class="private-note inline-flex min-h-[34px] items-center gap-2 font-mono text-[9px] tracking-[.35px] text-[#8999a8]">No public repository</span>}
     </div>
   </div>
