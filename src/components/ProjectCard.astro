@@ -3,40 +3,40 @@ import type { Project } from "../data/projects";
 interface Props { project: Project; index: number; }
 const { project, index } = Astro.props;
 ---
-<article class:list={["project-card", "accent-" + project.accent]}>
-  <div class="project-cover" aria-label={project.name + " banner"}>
+<article class:list={["project-card group relative flex flex-col overflow-hidden rounded-[26px] border border-white/10 bg-gradient-to-br from-[#141f2d] to-[#0a1019] transition duration-300 hover:-translate-y-1 hover:border-cyan/40 max-[760px]:min-h-0", "accent-" + project.accent]}>
+  <div class="project-cover relative grid aspect-[17/6] w-full place-items-center overflow-hidden border-b border-white/10 bg-[#08111d]" aria-label={project.name + " banner"}>
     {project.banner ? (
-      <img class="project-banner" src={project.banner} alt={project.name + " banner artwork"} loading="lazy" decoding="async" />
+      <img class="project-banner relative z-0 block h-full w-full object-cover p-0 transition duration-700 group-hover:scale-[1.025]" src={project.banner} alt={project.name + " banner artwork"} loading="lazy" decoding="async" />
     ) : (
-      <div class="project-cover-placeholder" aria-hidden="true">
-        <span class="placeholder-orbit"></span>
-        <strong>{project.initials}</strong>
-        <small>GAMERCR4CKED / PROJECT {String(index + 1).padStart(2, "0")}</small>
+      <div class="project-cover-placeholder relative grid h-full w-full place-items-center overflow-hidden" aria-hidden="true">
+        <span class="placeholder-orbit absolute h-[150px] w-[150px] rounded-full border border-cyan/20 shadow-[0_0_50px_rgba(101,232,224,.08),inset_0_0_38px_rgba(101,232,224,.06)]"></span>
+        <strong class="relative z-[1] font-mono text-[76px] font-extrabold tracking-[-8px] text-white/85 drop-shadow-[0_0_35px_rgba(101,232,224,.25)]">{project.initials}</strong>
+        <small class="absolute bottom-[14px] left-[18px] font-mono text-[8px] tracking-[1.1px] text-[#9aabb9]">GAMERCR4CKED / PROJECT {String(index + 1).padStart(2, "0")}</small>
       </div>
     )}
-    <span class="project-cover-shade" aria-hidden="true"></span>
-    <span class="project-cover-label">{project.category}</span>
+    <span class="project-cover-shade pointer-events-none absolute inset-0" aria-hidden="true"></span>
+    <span class="project-cover-label absolute bottom-3 left-[17px] z-[2] max-w-[calc(100%-36px)] truncate font-mono text-[9px] uppercase tracking-[.8px] text-white/85">{project.category}</span>
   </div>
-  <div class="project-card-content">
-    <div class="project-card-top">
-      <span class="project-index">PROJECT / {String(index + 1).padStart(2, "0")}</span>
-      <span class:list={["project-status", "status-" + project.status.toLowerCase()]}>{project.statusLabel}</span>
+  <div class="project-card-content relative z-[2] flex flex-1 flex-col p-[21px_23px_22px] max-[760px]:p-[19px_20px_21px]">
+    <div class="project-card-top relative z-[1] flex items-center justify-between gap-3">
+      <span class="project-index font-mono text-[9px] uppercase tracking-[1.1px] text-[#8494a3]">PROJECT / {String(index + 1).padStart(2, "0")}</span>
+      <span class:list={["project-status inline-flex rounded-full border bg-white/[.025] px-2.5 py-1.5 font-mono text-[9px]", "status-" + project.status.toLowerCase(), { "border-cyan/30 text-cyan": project.status.toLowerCase() === "complete", "border-violet/30 text-violet": project.status.toLowerCase() === "building", "border-lime/30 text-lime": project.status.toLowerCase() === "rework", "border-blue/30 text-blue": project.status.toLowerCase() === "experiment" }]}>{project.statusLabel}</span>
     </div>
-    <div class="project-card-heading">
+    <div class="project-card-heading relative z-[1] my-[18px] flex items-start gap-[13px] max-[760px]:gap-3">
       {project.avatar ? (
-        <img class="project-avatar" src={project.avatar} alt={project.name + " avatar"} loading="lazy" decoding="async" />
+        <img class="project-avatar block h-[52px] w-[52px] shrink-0 rounded-[15px] border border-cyan/25 group-hover:border-cyan/55 max-[760px]:h-12 max-[760px]:w-12 bg-[#0a1421] object-cover" src={project.avatar} alt={project.name + " avatar"} loading="lazy" decoding="async" />
       ) : (
-        <span class="project-monogram" aria-hidden="true">{project.initials}</span>
+        <span class:list={["project-monogram grid h-[52px] w-[52px] shrink-0 place-items-center rounded-[15px] border font-mono max-[760px]:h-12 max-[760px]:w-12 text-sm font-bold", { "border-cyan/30 bg-cyan/10 text-cyan": project.accent === "cyan", "border-violet/30 bg-violet/10 text-violet": project.accent === "violet", "border-lime/30 bg-lime/10 text-lime": project.accent === "lime", "border-blue/30 bg-blue/10 text-blue": project.accent === "blue" }] } aria-hidden="true">{project.initials}</span>
       )}
-      <div><h3>{project.name}</h3><p class="project-description">{project.description}</p></div>
+      <div class="min-w-0"><h3 class="mb-[5px] text-[25px] font-semibold leading-[1.2] tracking-[-.9px]">{project.name}</h3><p class="project-description m-0 text-xs leading-[1.75] text-[#c5d0d9]">{project.description}</p></div>
     </div>
-    <p class="project-details">{project.details}</p>
-    <div class="tag-list">{project.stack.map((item) => <span class="tag">{item}</span>)}</div>
-    <div class="project-actions">
-      {project.repository && <a class="project-action" href={project.repository} target="_blank" rel="noopener noreferrer">View public repository <span aria-hidden="true">↗</span></a>}
-      {project.website && <a class="project-action project-action-secondary" href={project.website} target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a>}
-      {!project.repository && project.sourcePrivate && <span class="private-note"><span aria-hidden="true">◈</span> Source repository is private</span>}
-      {!project.repository && !project.sourcePrivate && !project.website && <span class="private-note">No public repository</span>}
+    <p class="project-details mb-[18px] text-xs leading-[1.9] text-muted">{project.details}</p>
+    <div class="tag-list mt-auto flex flex-wrap gap-[7px] pt-1">{project.stack.map((item) => <span class="tag inline-flex rounded-full border border-white/10 bg-white/[.025] px-[11px] py-[6px] font-mono text-[10px] text-[#aebdca] transition-colors hover:border-cyan/35 hover:bg-cyan/10 hover:text-[#e4fffc]">{item}</span>)}</div>
+    <div class="project-actions mt-5 flex flex-wrap items-center gap-[9px] border-t border-white/10 pt-4">
+      {project.repository && <a class="project-action inline-flex min-h-[37px] items-center gap-[9px] rounded-full border border-cyan/25 bg-cyan/5 px-[13px] text-[10px] font-semibold text-[#8df4ed] transition duration-300 hover:-translate-y-0.5 hover:border-cyan/55 hover:bg-cyan/10" href={project.repository} target="_blank" rel="noopener noreferrer">View public repository <span aria-hidden="true">↗</span></a>}
+      {project.website && <a class="project-action project-action-secondary inline-flex min-h-[37px] items-center gap-[9px] rounded-full border border-white/10 bg-white/[.025] px-[13px] text-[10px] font-semibold text-[#d1dde6] transition duration-300 hover:-translate-y-0.5 hover:border-violet/50 hover:bg-violet/10" href={project.website} target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a>}
+      {!project.repository && project.sourcePrivate && <span class="private-note inline-flex min-h-[34px] items-center gap-2 font-mono text-[9px] tracking-[.35px] text-[#8999a8]"><span class="text-violet text-xs" aria-hidden="true">◈</span> Source repository is private</span>}
+      {!project.repository && !project.sourcePrivate && !project.website && <span class="private-note inline-flex min-h-[34px] items-center gap-2 font-mono text-[9px] tracking-[.35px] text-[#8999a8]">No public repository</span>}
     </div>
   </div>
 </article>
