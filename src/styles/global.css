@@ -54,7 +54,6 @@ button { font: inherit; }
 }
 .eyebrow-dot,.pulse-dot {
   flex: 0 0 7px;
-  border-radius: 50%;
   background: var(--cyan);
   box-shadow: 0 0 13px rgba(101,232,224,.8);
 }
@@ -293,14 +292,14 @@ body {
 }
 .brand:hover .brand-avatar { transform: rotate(-5deg) scale(1.04); box-shadow: 0 0 28px rgba(101,232,224,.24); }
 .nav-contact {
-  border-radius: 999px;
   background: rgba(101,232,224,.045);
 }
 .nav-contact:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(101,232,224,.08); }
-.menu-toggle { border-radius: 14px; transition: border-color .25s ease, background .25s ease, transform .25s var(--ease-out); }
+.menu-toggle {
+  transition: border-color .25s ease, background .25s ease, transform .25s var(--ease-out);
+}
 .menu-toggle:hover { background: rgba(101,232,224,.07); border-color: rgba(101,232,224,.55); }
 .button {
-  border-radius: 999px;
   padding-inline: 22px;
   box-shadow: 0 5px 18px rgba(0,0,0,.10);
   transition: transform .32s var(--ease-out), background .28s ease, border-color .28s ease, box-shadow .32s ease, color .28s ease;
@@ -314,18 +313,10 @@ body {
   transition: color .25s ease, gap .25s var(--ease-out);
 }
 .tag {
-  border-radius: 999px;
   background: rgba(255,255,255,.025);
   transition: border-color .25s ease, background .25s ease, color .25s ease;
 }
 .tag:hover { border-color: rgba(101,232,224,.35); background: rgba(101,232,224,.07); color: #e4fffc; }
-.code-window {
-  border-radius: 22px;
-  overflow: hidden;
-}
-.floating-chip {
-  border-radius: 999px;
-}
 .project-card {
   min-height: 0;
   border-color: rgba(120,145,166,.2);
@@ -416,7 +407,6 @@ body {
 }
 .private-note span { color: var(--violet); font-size: 12px; }
 .interest-card,.skill-panel {
-  border-radius: var(--radius-lg);
   background: linear-gradient(145deg, rgba(20,31,45,.82), rgba(10,16,25,.78));
   transition: transform .35s var(--ease-out), border-color .3s ease, box-shadow .35s ease;
 }
@@ -447,9 +437,6 @@ body {
   transition: transform .35s cubic-bezier(.22,1,.36,1), border-color .3s ease, box-shadow .3s ease;
 }
 .project-card:hover .project-avatar { transform: translateY(-2px) rotate(-2deg); border-color: rgba(101,232,224,.55); box-shadow: 0 8px 22px rgba(0,0,0,.25), 0 0 22px rgba(101,232,224,.13); }
-.project-monogram {
-  aspect-ratio: 1 / 1;
-}
 @media (max-width: 760px) {
 }
 @media (max-width: 420px) {
