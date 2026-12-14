@@ -3,8 +3,8 @@ import type { Project } from "../data/projects";
 interface Props { project: Project; index: number; }
 const { project, index } = Astro.props;
 ---
-<article class:list={["project-card", "accent-" + project.accent]}>
-  <div class="project-cover" aria-label={project.name + " banner"}>
+<article class:list={["project-card group relative flex min-h-0 flex-col overflow-hidden rounded-[26px] border border-white/10 bg-gradient-to-br from-[#141f2d] to-[#0a1019] transition duration-300 hover:-translate-y-1 hover:border-cyan/40", "accent-" + project.accent]}>
+  <div class="project-cover relative grid aspect-[17/6] w-full place-items-center overflow-hidden border-b border-white/10 bg-[#08111d]" aria-label={project.name + " banner"}>
     {project.banner ? (
       <img class="project-banner" src={project.banner} alt={project.name + " banner artwork"} loading="lazy" decoding="async" />
     ) : (
@@ -14,25 +14,25 @@ const { project, index } = Astro.props;
         <small>GAMERCR4CKED / PROJECT {String(index + 1).padStart(2, "0")}</small>
       </div>
     )}
-    <span class="project-cover-shade" aria-hidden="true"></span>
-    <span class="project-cover-label">{project.category}</span>
+    <span class="project-cover-shade pointer-events-none absolute inset-0" aria-hidden="true"></span>
+    <span class="project-cover-label absolute bottom-3 left-[17px] z-[2] max-w-[calc(100%-36px)] truncate font-mono text-[9px] uppercase tracking-[.8px] text-white/85">{project.category}</span>
   </div>
-  <div class="project-card-content">
-    <div class="project-card-top">
-      <span class="project-index">PROJECT / {String(index + 1).padStart(2, "0")}</span>
+  <div class="project-card-content relative z-[2] flex flex-1 flex-col p-[21px_23px_22px]">
+    <div class="project-card-top relative z-[1] flex items-center justify-between gap-3">
+      <span class="project-index font-mono text-[9px] uppercase tracking-[1.1px] text-[#8494a3]">PROJECT / {String(index + 1).padStart(2, "0")}</span>
       <span class:list={["project-status", "status-" + project.status.toLowerCase()]}>{project.statusLabel}</span>
     </div>
-    <div class="project-card-heading">
+    <div class="project-card-heading relative z-[1] my-[18px] flex items-start gap-[13px]">
       {project.avatar ? (
-        <img class="project-avatar" src={project.avatar} alt={project.name + " avatar"} loading="lazy" decoding="async" />
+        <img class="project-avatar block h-[52px] w-[52px] shrink-0 rounded-[15px] border border-cyan/25 bg-[#0a1421] object-cover" src={project.avatar} alt={project.name + " avatar"} loading="lazy" decoding="async" />
       ) : (
         <span class="project-monogram" aria-hidden="true">{project.initials}</span>
       )}
-      <div><h3>{project.name}</h3><p class="project-description">{project.description}</p></div>
+      <div><h3>{project.name}</h3><p class="project-description m-0 text-xs leading-[1.75] text-[#c5d0d9]">{project.description}</p></div>
     </div>
-    <p class="project-details">{project.details}</p>
-    <div class="tag-list">{project.stack.map((item) => <span class="tag">{item}</span>)}</div>
-    <div class="project-actions">
+    <p class="project-details mb-[18px] text-xs leading-[1.9] text-muted">{project.details}</p>
+    <div class="tag-list flex flex-wrap gap-[7px] pt-1">{project.stack.map((item) => <span class="tag">{item}</span>)}</div>
+    <div class="project-actions mt-5 flex flex-wrap items-center gap-[9px] border-t border-white/10 pt-4">
       {project.repository && <a class="project-action" href={project.repository} target="_blank" rel="noopener noreferrer">View public repository <span aria-hidden="true">↗</span></a>}
       {project.website && <a class="project-action project-action-secondary" href={project.website} target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a>}
       {!project.repository && project.sourcePrivate && <span class="private-note"><span aria-hidden="true">◈</span> Source repository is private</span>}
