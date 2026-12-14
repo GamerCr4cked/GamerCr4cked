@@ -143,41 +143,11 @@ button { font: inherit; }
 @keyframes pulse { 50% { opacity: .45; box-shadow: 0 0 4px rgba(101,232,224,.3); } }
 @keyframes blink { 50% { opacity: 0; } }
 
-@media (max-width: 760px) {
-  .menu-toggle {
-  cursor: pointer;
-}
-  .menu-toggle span {
-  transition: transform .2s ease;
-}
-  .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
-  .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
-  .site-nav {
-  background: #0c131d;
-}
-  .nav-link {
-  border-bottom: 1px solid rgba(154,169,184,.1);
-}
-  .nav-contact {
-  text-align: center;
-}
-  .chip-top { right: 0; }
-  .chip-bottom { left: 0; }
-  .big-index { font-size: 100px; }
-  .process-list p { grid-column: 2; }
-}
-@media (max-width: 420px) {
-  .brand-word {
-  font-size: 9px;
-}
-  .code-body { padding-inline: 5px; }
-  .code-line {
-  font-size: 9px;
-}
-  .floating-chip {
-  font-size: 8px;
-}
-}
+
+.menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+
+
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
