@@ -35,13 +35,7 @@ button { font: inherit; }
 .skip-link:focus { transform: translateY(0); }
 .ambient { position: fixed; z-index: -1; width: 36rem; height: 36rem; border-radius: 50%; filter: blur(125px); opacity: .09; pointer-events: none; }
 .ambient-a { top: -26rem; right: -12rem; background: #00e6d6; }
-.ambient-b { bottom: -30rem; left: -15rem; background: #6155ff; }
-.nav-contact:hover { border-color: var(--cyan); background: var(--cyan-soft); }
-.button {
-  transition: transform .2s ease,background .2s ease,border-color .2s ease;
-}
-.button:hover { transform: translateY(-3px); }
-.button-primary { color: #061211; background: var(--cyan); }
+.ambient-b { bottom: -30rem; left: -15rem; background: #6155ff; }.button-primary { color: #061211; background: var(--cyan); }
 .button-primary:hover { background: #a0fff7; }
 .button-primary span { font-size: 16px; }
 .button-secondary { border: 1px solid var(--line); color: var(--paper); }
@@ -71,11 +65,7 @@ button { font: inherit; }
 .chip-top { top: 44px; right: -9px; transform: rotate(3deg); }
 .chip-bottom { bottom: 42px; left: -12px; transform: rotate(-3deg); }
 .ticker-track i { color: var(--cyan); font-style: normal; font-size: 15px; }
-.project-card::after { position: absolute; top: -75px; right: -75px; width: 190px; height: 190px; border: 1px solid rgba(101,232,224,.09); border-radius: 50%; content: ""; pointer-events: none; }
-.contact-cta {
-  background: radial-gradient(ellipse at 80% 50%,rgba(36,149,143,.12),transparent 48%),#0d141e;
-}
-.interest-number { color: #758696; font: 9px var(--font-mono); letter-spacing: 1px; }
+.project-card::after { position: absolute; top: -75px; right: -75px; width: 190px; height: 190px; border: 1px solid rgba(101,232,224,.09); border-radius: 50%; content: ""; pointer-events: none; }.interest-number { color: #758696; font: 9px var(--font-mono); letter-spacing: 1px; }
 .projects-grid .project-card { min-height: 385px; }
 
 /* Motion and responsive layout */
@@ -94,10 +84,6 @@ button { font: inherit; }
 
 /* Refined visual pass — softer geometry, layered surfaces, and calmer motion */
 :root {
-  --radius-sm: 12px;
-  --radius-md: 18px;
-  --radius-lg: 24px;
-  --radius-xl: 30px;
   --ease-out: cubic-bezier(.22,1,.36,1);
 }
 body {
@@ -110,16 +96,15 @@ body {
   background: rgba(9,13,20,.78);
   backdrop-filter: blur(18px) saturate(140%);
   -webkit-backdrop-filter: blur(18px) saturate(140%);
-  border-bottom-color: rgba(154,169,184,.12);
 }
 .brand-avatar {
   transition: transform .35s var(--ease-out), box-shadow .35s ease;
 }
 .brand:hover .brand-avatar { transform: rotate(-5deg) scale(1.04); box-shadow: 0 0 28px rgba(101,232,224,.24); }
-.nav-contact {
-  background: rgba(101,232,224,.045);
+.nav-contact:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(101,232,224,.08);
 }
-.nav-contact:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(101,232,224,.08); }
 .menu-toggle {
   transition: border-color .25s ease, background .25s ease, transform .25s var(--ease-out);
 }
@@ -148,23 +133,14 @@ body {
 .project-cover-shade {
   z-index: 1;
   pointer-events: none;
-  background: linear-gradient(180deg, rgba(4,9,16,.02) 38%, rgba(4,9,16,.52) 100%);
 }
 .project-cover-placeholder {
-  place-items: center;
   background:
     radial-gradient(circle at 50% 50%, rgba(101,232,224,.15), transparent 42%),
     linear-gradient(135deg, rgba(169,155,255,.08), transparent 50%);
 }
 .contact-cta {
   background: radial-gradient(ellipse at 80% 50%,rgba(36,149,143,.16),transparent 48%),linear-gradient(120deg,#0d141e,#0b121c);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .project-card,.project-card::after,.project-cover img,.button,.nav-contact,.brand-avatar,.interest-card,.skill-panel,.project-action { transition: none !important; }
-}
-.project-cover-shade {
-  background: linear-gradient(180deg, rgba(4,9,16,.02) 35%, rgba(4,9,16,.64) 100%);
 }
 .project-avatar {
   box-shadow: 0 5px 18px rgba(0,0,0,.24), 0 0 20px rgba(101,232,224,.07);
