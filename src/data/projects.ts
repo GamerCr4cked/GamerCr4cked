@@ -64,8 +64,8 @@ export const projects: Project[] = [
     stack: ["Astro", "TypeScript", "Tailwind CSS", "Cloudflare Workers"],
     repository: "https://github.com/GamerCr4cked/Tidewritten",
     website: "https://tidewritten.gcr4cked.dpdns.org/",
-    avatar: "https://raw.githubusercontent.com/GamerCr4cked/GamerCr4cked/main/Tidewrittern-icon.png",
-    banner: "https://raw.githubusercontent.com/GamerCr4cked/GamerCr4cked/main/Tidewritten-banner.png",
+    avatar: "/images/projects/tidewritten.png",
+    banner: "/images/projects/tidewritten-banner.png",
     featured: true,
   },
   {
