@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gcr4cked.dpdns.org/sitemap.xml
+Sitemap: https://me.gcspace.xyz/sitemap.xml
