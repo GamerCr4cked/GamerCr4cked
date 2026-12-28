@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gcr4cked.dpdns.org">Portfolio</a> ·
+  <a href="https://me.gcspace.xyz">Portfolio</a> ·
   <a href="https://github.com/GamerCr4cked">GitHub</a>
 </p>
 
@@ -65,7 +65,7 @@ Node.js · Electron · Astro · Discord.js · SQLite · Paper / Purpur · Cloudf
 
 ## Find me
 
-- 🌐 **Website:** [gcr4cked.dpdns.org](https://gcr4cked.dpdns.org)
+- 🌐 **Website:** [me.gcspace.xyz](https://me.gcspace.xyz)
 - 🧑‍💻 **GitHub:** [@GamerCr4cked](https://github.com/GamerCr4cked)
 
 ---
