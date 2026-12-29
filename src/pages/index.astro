@@ -3,61 +3,77 @@ import BaseLayout from "../components/BaseLayout.astro";
 import ProjectCard from "../components/ProjectCard.astro";
 import { projects } from "../data/projects";
 const featuredProjects = projects.filter((project) => project.featured);
+const focus = [
+  { number: "01", title: "Web & product development", copy: "Building useful interfaces, dashboards, and web experiences." },
+  { number: "02", title: "Bots & automation", copy: "Creating Discord tools, integrations, and practical automation." },
+  { number: "03", title: "Game systems", copy: "Exploring Minecraft plugins, server systems, and game concepts." },
+];
 ---
 <BaseLayout title="GamerCr4cked — Student Developer & Builder" description="The personal portfolio of GamerCr4cked: a student developer from Bangladesh building websites, Discord bots, desktop tools, and gaming projects." active="Home">
-  <section class="hero-section page-container mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] grid min-h-[650px] grid-cols-[1.05fr_.95fr] items-center gap-11 py-[78px] pb-[88px] max-[980px]:gap-5 max-[760px]:grid-cols-1 max-[760px]:py-[70px] max-[760px]:pb-[50px]">
-    <div class="hero-copy min-w-0">
-      <div class="eyebrow m-0 flex items-center gap-2.5 font-mono text-[10px] uppercase tracking-[1.7px] text-cyan"><span class="eyebrow-dot h-[7px] w-[7px] shrink-0 rounded-full bg-cyan shadow-[0_0_13px_rgba(101,232,224,.8)]"></span> STUDENT DEVELOPER · BANGLADESH</div>
-      <p class="hero-pretitle mt-[46px] font-mono text-[11px] tracking-[2px] text-muted">HEY, I'M</p>
-      <h1 class="mt-1 text-[clamp(58px,8vw,100px)] font-extrabold leading-[.98] tracking-[-7px] max-[980px]:text-[clamp(56px,7vw,78px)] max-[980px]:tracking-[-5px] max-[760px]:text-[clamp(64px,13vw,92px)] max-[420px]:text-[58px] max-[420px]:tracking-[-4px]">Gamer<span class="block text-cyan">Cr4cked</span><span class="inline text-violet">.</span></h1>
-      <p class="hero-statement mt-6 text-[clamp(21px,2.4vw,29px)] font-semibold tracking-[-.8px] max-[420px]:text-xl">I build software to solve <span class="text-cyan">real problems.</span></p>
-      <p class="hero-description mb-[27px] mt-[14px] max-w-[500px] text-sm leading-[1.9] text-muted">I work on websites, Discord bots, desktop applications, and game systems. I’m still learning, so I focus on building, testing, and improving practical projects.</p>
-      <div class="hero-actions flex flex-wrap gap-[11px]">
-        <a class="button button-primary inline-flex min-h-[50px] items-center justify-center gap-[18px] rounded-full px-[22px] text-xs font-extrabold" href="/projects/">View projects <span aria-hidden="true">↗</span></a>
-        <a class="button button-secondary inline-flex min-h-[50px] items-center justify-center gap-[18px] rounded-full border px-[22px] text-xs font-extrabold" href="/about/">About me <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="hero-footnote mt-[35px] flex items-center gap-2.5 font-mono text-[10px] text-[#80909e]"><span class="pulse-dot h-[7px] w-[7px] shrink-0 rounded-full bg-cyan shadow-[0_0_13px_rgba(101,232,224,.8)]"></span> Currently learning and building</div>
-    </div>
-    <div class="hero-visual relative grid min-h-[430px] place-items-center max-[980px]:scale-[.94] max-[760px]:mt-2 max-[760px]:min-h-[390px] max-[760px]:scale-100 max-[420px]:min-h-[340px]" aria-label="Decorative code editor illustration">
-      <div class="visual-glow absolute h-[320px] w-[320px] rounded-full bg-[rgba(38,205,193,.12)] blur-[80px]"></div>
-      <div class="code-window relative z-[1] w-full max-w-[480px] overflow-hidden rounded-[22px] border border-[#314252] bg-[#0f1722]/95 shadow-[0_35px_90px_rgba(0,0,0,.4)] max-[760px]:max-w-[490px]">
-        <div class="window-bar flex h-[43px] items-center justify-between border-b border-[#263341] px-[14px] font-mono text-[10px] text-[#8494a3]"><div class="window-dots flex gap-[5px]"><i class="h-[7px] w-[7px] rounded-full bg-[#ff7777]"></i><i class="h-[7px] w-[7px] rounded-full bg-[#e8c36c]"></i><i class="h-[7px] w-[7px] rounded-full bg-[#75d8a3]"></i></div><span>About.java</span><span class="window-lock">GC / 01</span></div>
-        <div class="code-body overflow-hidden px-3 pb-[22px] pt-[21px] max-[420px]:px-[5px]">
-          <div class="code-line flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number w-[18px] shrink-0 text-right text-[#506171]">01</span><span><b class="code-purple">public class</b> <b class="code-blue">About</b> &#123;</span></div>
-          <div class="code-line indent flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number w-[18px] shrink-0 text-right text-[#506171]">02</span><span><b class="code-purple">private static final</b> String NAME = <b class="code-green">"GamerCr4cked"</b>;</span></div>
-          <div class="code-line indent flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number w-[18px] shrink-0 text-right text-[#506171]">03</span><span><b class="code-purple">private static final</b> String LOCATION = <b class="code-green">"Bangladesh"</b>;</span></div>
-          <div class="code-line indent flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number w-[18px] shrink-0 text-right text-[#506171]">04</span><span><b class="code-purple">private static final</b> String[] INTERESTS = &#123;</span></div>
-          <div class="code-line indent-2 flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number w-[18px] shrink-0 text-right text-[#506171]">05</span><span><b class="code-green">"Java &amp; plugin development"</b>,</span></div>
-          <div class="code-line indent-2 flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number w-[18px] shrink-0 text-right text-[#506171]">06</span><span><b class="code-green">"Minecraft systems"</b>,</span></div>
-          <div class="code-line indent-2 flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number w-[18px] shrink-0 text-right text-[#506171]">07</span><span><b class="code-green">"Web development"</b></span></div>
-          <div class="code-line indent flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number w-[18px] shrink-0 text-right text-[#506171]">08</span><span>&#125;;</span></div>
-          <div class="code-line indent flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number w-[18px] shrink-0 text-right text-[#506171]">09</span><span><b class="code-purple">private static final</b> String MINDSET = <b class="code-green">"Learn by building"</b>;</span></div>
-          <div class="code-line flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number w-[18px] shrink-0 text-right text-[#506171]">10</span><span>&#125;</span></div>
-          <div class="code-line code-last flex min-h-[27px] gap-[18px] whitespace-nowrap font-mono text-[11px] leading-[27px] text-[#d8e3ec] max-[420px]:gap-[11px] max-[420px]:text-[9px]"><span class="line-number w-[18px] shrink-0 text-right text-[#506171]">11</span><span><b class="code-purple"> // Always learning, always building.</b><span class="code-caret ml-[5px] inline-block h-[13px] w-[6px] align-[-2px] bg-cyan"></span></span></div>
+  <section class="home-hero">
+    <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div><div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+    <div class="hero-layout page-container">
+      <div class="hero-copy">
+        <div class="hero-kicker"><span class="live-dot"></span> INDEPENDENT CREATOR <span class="kicker-divider">/</span> BANGLADESH</div>
+        <p class="hero-overline">HELLO, I'M</p>
+        <h1>GamerCr4cked<span class="hero-period">.</span></h1>
+        <p class="hero-lead">I turn ideas into <span>working software.</span></p>
+        <p class="hero-description">I build websites, Discord bots, desktop applications, and game systems. I learn by making things, solving problems, and improving each project along the way.</p>
+        <div class="hero-actions">
+          <a class="action-primary" href="/projects/">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="action-quiet" href="/about/">Get to know me <span aria-hidden="true">→</span></a>
         </div>
-        <div class="window-status flex justify-between border-t border-[#263341] px-[14px] py-2.5 font-mono text-[9px] text-[#8c9aa8]"><span>●</span> learning in progress <span class="status-right">UTF-8 · Java</span></div>
+        <div class="hero-proof"><span>Currently learning & building</span><span class="proof-line"></span><span>08 projects listed</span></div>
       </div>
-      <div class="floating-chip chip-top absolute max-[760px]:right-0 max-[420px]:text-[8px] z-[2] flex items-center gap-[9px] rounded-full border border-[#344452] bg-[#121c28] px-[13px] py-2.5 font-mono text-[9px] tracking-[.7px] text-[#c0ccd6] shadow-[0_12px_35px_rgba(0,0,0,.2)]"><span>✳</span> BUILD · TEST · IMPROVE</div>
-      <div class="floating-chip chip-bottom absolute max-[760px]:left-0 max-[420px]:text-[8px] z-[2] flex items-center gap-[9px] rounded-full border border-[#344452] bg-[#121c28] px-[13px] py-2.5 font-mono text-[9px] tracking-[.7px] text-[#c0ccd6] shadow-[0_12px_35px_rgba(0,0,0,.2)]"><span class="chip-square h-[7px] w-[7px] bg-violet"></span> 08+ PROJECTS</div>
-      <div class="visual-coordinate absolute bottom-0 right-0 text-right font-mono text-[8px] leading-[1.8] tracking-[1px] text-[#536574]">23°N 90°E<br />INDEPENDENTLY BUILT</div>
+      <div class="hero-stage">
+        <div class="stage-backdrop"></div>
+        <div class="stage-card stage-card-main">
+          <div class="stage-card-top"><span>GC / PROFILE</span><span class="stage-status"><i></i> IN PROGRESS</span></div>
+          <div class="stage-identity">
+            <img src="/images/gamercr4cked.png" alt="GamerCr4cked profile avatar" width="112" height="112"/>
+            <div><span class="stage-label">THE BUILDER</span><h2>Curious by nature.<br/>Builder by practice.</h2></div>
+          </div>
+          <div class="stage-rule"></div>
+          <div class="stage-facts"><div><span>FOCUS</span><strong>Software & systems</strong></div><div><span>APPROACH</span><strong>Learn by building</strong></div></div>
+          <div class="stage-card-bottom"><span>GAMERCR4CKED</span><span>23°N · 90°E</span></div>
+        </div>
+        <div class="stage-float stage-float-top"><span class="float-symbol">✳</span><span>DESIGN <b>×</b> CODE</span></div>
+        <div class="stage-float stage-float-bottom"><span class="float-pulse"></span><span>ALWAYS IMPROVING</span></div>
+        <div class="stage-index">01 <span>/</span> 04</div>
+      </div>
+    </div>
+    <a class="hero-scroll" href="#selected-work"><span>SCROLL TO EXPLORE</span><i></i></a>
+  </section>
+
+  <section class="discipline-strip" aria-label="Areas of interest"><div class="discipline-track"><span>WEB DEVELOPMENT</span><i>✳</i><span>DISCORD BOTS</span><i>✳</i><span>DESKTOP SOFTWARE</span><i>✳</i><span>MINECRAFT SYSTEMS</span><i>✳</i><span>LOCAL AI</span><i>✳</i><span>CREATIVE BUILDS</span><i>✳</i><span>WEB DEVELOPMENT</span><i>✳</i><span>DISCORD BOTS</span><i>✳</i><span>DESKTOP SOFTWARE</span><i>✳</i><span>MINECRAFT SYSTEMS</span><i>✳</i><span>LOCAL AI</span><i>✳</i><span>CREATIVE BUILDS</span><i>✳</i></div></section>
+
+  <section class="home-work page-container" id="selected-work">
+    <div class="section-heading-row"><div><span class="section-index">01 — SELECTED WORK</span><h2>Things I've <em>built.</em></h2></div><a class="text-link" href="/projects/">View all projects <span>↗</span></a></div>
+    <div class="home-project-layout">
+      {featuredProjects[0] && <div class="home-project-feature"><ProjectCard project={featuredProjects[0]} index={0}/></div>}
+      <div class="home-project-stack">{featuredProjects.slice(1,3).map((project,index)=><ProjectCard project={project} index={index+1}/>)}</div>
+    </div>
+    <div class="work-footnote"><span>SELECTED PROJECTS</span><span>MORE EXPERIMENTS, BUILDS & DETAILS IN THE PROJECT INDEX <a href="/projects/">OPEN INDEX ↗</a></span></div>
+  </section>
+
+  <section class="home-intro">
+    <div class="page-container intro-layout">
+      <div class="intro-mark"><span>GC</span><i>ABOUT THE CREATOR</i></div>
+      <div class="intro-copy"><span class="section-index">02 — A LITTLE ABOUT ME</span><h2>Still learning.<br/><em>Always creating.</em></h2><p>I'm a student from Bangladesh interested in software development, creative technology, and game systems. I enjoy understanding how things work and turning that curiosity into real projects.</p><a class="text-link" href="/about/">More about me <span>↗</span></a></div>
+      <div class="intro-aside"><span class="aside-quote">“</span><p>Build something. Learn something. Make it better.</p><span>THE WAY I LIKE TO WORK</span></div>
     </div>
   </section>
-  <section class="ticker-band overflow-hidden border-y border-line bg-[rgba(17,25,37,.72)]" aria-label="Interests"><div class="ticker-track flex min-h-[68px] w-max items-center gap-8 px-7 font-mono text-[10px] tracking-[1.4px] text-[#b9c5cf]"><span>WEB DEVELOPMENT</span><i>✳</i><span>DISCORD BOTS</span><i>✳</i><span>DESKTOP APPS</span><i>✳</i><span>MINECRAFT</span><i>✳</i><span>JAVA PLUGINS</span><i>✳</i><span>CREATIVE BUILDS</span><i>✳</i></div></section>
-  <section class="section-block page-container mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] py-28 max-[760px]:py-[78px]">
-    <div class="section-intro mb-[38px] flex items-end justify-between gap-7 max-[760px]:items-start max-[760px]:flex-col"><div><p class="eyebrow m-0 flex items-center gap-2.5 font-mono text-[10px] uppercase tracking-[1.7px] text-cyan">01 / SELECTED WORK</p><h2 class="mt-[14px] text-[clamp(34px,4.8vw,54px)] font-bold leading-[1.12] tracking-[-2.6px]">Selected<br /><span class="text-cyan">projects.</span></h2></div><a class="inline-link inline-flex items-center gap-3 text-xs font-semibold text-cyan transition-[gap] duration-300 hover:gap-4" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
-    <div class="featured-grid grid grid-cols-2 gap-[15px] max-[760px]:grid-cols-1">{featuredProjects.map((project, index) => <ProjectCard project={project} index={index} />)}</div>
+
+  <section class="home-focus page-container">
+    <div class="section-heading-row"><div><span class="section-index">03 — WHAT I WORK ON</span><h2>Areas of <em>focus.</em></h2></div><p class="section-heading-note">A few of the directions I explore through hands-on work.</p></div>
+    <div class="focus-bento">{focus.map((item,index)=><article class:list={["focus-tile",`focus-tile-${index+1}`]}><span class="focus-number">{item.number}</span><div><h3>{item.title}</h3><p>{item.copy}</p></div><span class="focus-arrow">↗</span></article>)}</div>
   </section>
-  <section class="about-band border-y border-line bg-[linear-gradient(110deg,rgba(20,34,48,.9),rgba(12,18,28,.92))]"><div class="page-container about-band-inner mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] grid grid-cols-[.8fr_1.2fr] gap-20 py-[88px] max-[760px]:grid-cols-1 max-[760px]:gap-[35px] max-[760px]:py-[65px]">
-    <div class="about-band-label flex flex-col items-start justify-between"><p class="eyebrow m-0 flex items-center gap-2.5 font-mono text-[10px] uppercase tracking-[1.7px] text-cyan">02 / THE PERSON BEHIND THE PROJECTS</p><span class="big-index text-[clamp(90px,14vw,170px)] font-mono font-extrabold leading-[.9] tracking-[-14px] text-cyan/10 max-[760px]:text-[100px]">GC<span class="text-violet/30">.</span></span></div>
-    <div class="about-band-copy min-w-0"><h2 class="mb-[17px] text-[clamp(36px,5vw,56px)] font-bold leading-[1.12] tracking-[-2.8px]">A student developer<br /><span class="text-cyan">learning through projects.</span></h2><p class="mb-[22px] max-w-[560px] text-[13px] leading-[1.9] text-muted">I’m a student from Bangladesh interested in software development. I learn by building projects, debugging problems, and improving what I make.</p><a class="inline-link inline-flex items-center gap-3 text-xs font-semibold text-cyan transition-[gap] duration-300 hover:gap-4" href="/about/">More about me <span aria-hidden="true">↗</span></a></div>
-  </div></section>
-  <section class="section-block page-container focus-section mx-auto w-[min(var(--content),calc(100%_-_56px))] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)] py-28 max-[760px]:py-[78px]">
-    <div class="section-intro mb-[38px] flex items-end justify-between gap-7 max-[760px]:items-start max-[760px]:flex-col"><div><p class="eyebrow m-0 flex items-center gap-2.5 font-mono text-[10px] uppercase tracking-[1.7px] text-cyan">03 / CURRENT DIRECTION</p><h2 class="mt-[14px] text-[clamp(34px,4.8vw,54px)] font-bold leading-[1.12] tracking-[-2.6px]">Current<br /><span class="text-cyan">focus areas.</span></h2></div><p class="section-side-copy mb-1 max-w-[320px] text-[13px] text-muted">The areas I’m working on at the moment.</p></div>
-    <div class="focus-grid border-t border-line">
-      <article class="focus-item grid min-h-[98px] grid-cols-[70px_1fr_30px] items-center gap-[18px] border-b border-line max-[760px]:grid-cols-[38px_1fr_30px]"><span class="font-mono text-[11px] text-cyan">01</span><div><h3 class="mb-1 text-base font-semibold">Building better software</h3><p class="m-0 text-xs text-muted">Learning modern web and desktop development workflows.</p></div><b class="font-normal text-[#607181]">↗</b></article>
-      <article class="focus-item grid min-h-[98px] grid-cols-[70px_1fr_30px] items-center gap-[18px] border-b border-line max-[760px]:grid-cols-[38px_1fr_30px]"><span class="font-mono text-[11px] text-cyan">02</span><div><h3 class="mb-1 text-base font-semibold">Improving existing projects</h3><p class="m-0 text-xs text-muted">Polishing features, fixing issues, and keeping finished work reliable.</p></div><b class="font-normal text-[#607181]">↗</b></article>
-      <article class="focus-item grid min-h-[98px] grid-cols-[70px_1fr_30px] items-center gap-[18px] border-b border-line max-[760px]:grid-cols-[38px_1fr_30px]"><span class="font-mono text-[11px] text-cyan">03</span><div><h3 class="mb-1 text-base font-semibold">Exploring game systems</h3><p class="m-0 text-xs text-muted">Building Minecraft systems, exploring Java plugin development, and working on a separate game-platform idea.</p></div><b class="font-normal text-[#607181]">↗</b></article>
+
+  <section class="home-contact">
+    <div class="page-container contact-banner">
+      <div><span class="section-index">04 — LET'S CONNECT</span><h2>Have something<br/><em>in mind?</em></h2><p>Explore my work or find me on the platforms where I share it.</p></div>
+      <a class="action-primary" href="/contact/">Find my profiles <span aria-hidden="true">↗</span></a>
+      <div class="contact-watermark" aria-hidden="true">GC.</div>
     </div>
   </section>
-  <section class="contact-cta border-t border-line"><div class="page-container contact-cta-inner mx-auto flex items-center justify-between gap-6 py-[75px] w-[min(var(--content),calc(100%_-_56px))] max-[760px]:flex-col max-[760px]:items-start max-[760px]:py-[60px] max-[760px]:w-[min(calc(100%_-_40px),var(--content))] max-[420px]:w-[calc(100%_-_32px)]"><div><p class="eyebrow m-0 flex items-center gap-2.5 font-mono text-[10px] uppercase tracking-[1.7px] text-cyan">CONTACT</p><h2 class="mt-[14px] text-[clamp(36px,5vw,56px)] font-bold leading-[1.12] tracking-[-2.8px]">Have an idea?<br /><span class="text-cyan">Get in touch.</span></h2></div><a class="button button-primary inline-flex min-h-[50px] items-center justify-center gap-[18px] rounded-full px-[22px] text-xs font-extrabold" href="/contact/">Get in touch <span aria-hidden="true">↗</span></a></div></section>
 </BaseLayout>
