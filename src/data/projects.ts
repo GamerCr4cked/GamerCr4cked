@@ -63,7 +63,7 @@ export const projects: Project[] = [
     status: "Complete", statusLabel: "Complete · Maintenance", initials: "TW", accent: "cyan",
     stack: ["Astro", "TypeScript", "Tailwind CSS", "Cloudflare Workers"],
     repository: "https://github.com/GamerCr4cked/Tidewritten",
-    website: "https://tidewritten.gcr4cked.dpdns.org/",
+    website: "https://tidewritten.gcspace.xyz/",
     avatar: "/images/projects/tidewritten.png",
     banner: "/images/projects/tidewritten-banner.png",
     featured: true,
@@ -94,7 +94,7 @@ export const projects: Project[] = [
     status: "Rework", statusLabel: "Rework in progress", initials: "PC", accent: "lime",
     stack: ["Java", "Paper / Purpur", "Maven", "Discord"],
     sourcePrivate: true,
-    website: "https://pcsmp.gcr4cked.dpdns.org/",
+    website: "https://pcsmp.gcspace.xyz/",
   },
   {
     name: "GC-AI",
