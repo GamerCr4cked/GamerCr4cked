@@ -10,7 +10,7 @@ const links = [
 ];
 ---
 <header class="site-header">
-  <a class="brand" href="/" aria-label="GamerCr4cked home"><span class="brand-symbol">G<span>.</span></span><span class="brand-name">GAMERCR4CKED<small>PERSONAL PORTFOLIO</small></span></a>
+  <a class="brand" href="/" aria-label="GamerCr4cked home"><img class="brand-avatar" src="/images/gamercr4cked.png" alt="" width="42" height="42" decoding="async"/><span class="brand-name">GAMERCR4CKED<small>PERSONAL PORTFOLIO</small></span></a>
   <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false"><span></span><span></span><span class="sr-only">Toggle navigation</span></button>
   <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
     {links.map((link)=><a class:list={["nav-link",{ "is-active":active===link.label }]} href={link.href} aria-current={active===link.label?"page":undefined}>{link.label}</a>)}
