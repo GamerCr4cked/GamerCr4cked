@@ -91,8 +91,18 @@ button { font: inherit; }
   -webkit-backdrop-filter: blur(18px) saturate(140%);
 }
 .brand-avatar {
+  display: block;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  object-fit: cover;
+  border: 1px solid rgba(101,232,224,.34);
+  border-radius: 15px;
+  background: rgba(255,255,255,.06);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 8px 24px rgba(0,0,0,.2);
   transition: transform .35s var(--ease-out), box-shadow .35s ease;
 }
+.footer-avatar { width: 39px; height: 39px; border-radius: 14px; }
 .brand:hover .brand-avatar { transform: rotate(-5deg) scale(1.04); box-shadow: 0 0 28px rgba(101,232,224,.24); }
 .nav-contact:hover {
   transform: translateY(-2px);
