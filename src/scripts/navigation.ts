@@ -27,3 +27,42 @@ if (menuButton && navigation) {
 document.querySelectorAll<HTMLElement>("[data-year]").forEach((node) => {
   node.textContent = String(new Date().getFullYear());
 });
+
+
+// Progressive reveal and scroll progress. Content remains visible if JS is unavailable.
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const revealTargets = document.querySelectorAll<HTMLElement>(
+  "main > section, main .project-card, main .interest-card, main .skill-panel, main .account-card, main .process-list > div",
+);
+if (!reduceMotion && "IntersectionObserver" in window) {
+  document.documentElement.classList.add("motion-ready");
+  revealTargets.forEach((element, index) => {
+    element.classList.add("reveal");
+    element.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 75}ms`);
+  });
+  const observer = new IntersectionObserver((entries, activeObserver) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        activeObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -48px 0px" });
+  revealTargets.forEach((element) => observer.observe(element));
+}
+
+const progress = document.querySelector<HTMLElement>("[data-page-progress]");
+let progressQueued = false;
+const updateProgress = (): void => {
+  if (!progress || progressQueued) return;
+  progressQueued = true;
+  window.requestAnimationFrame(() => {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const amount = scrollable > 0 ? window.scrollY / scrollable : 0;
+    progress.style.transform = `scaleX(${Math.min(1, Math.max(0, amount))})`;
+    progressQueued = false;
+  });
+};
+window.addEventListener("scroll", updateProgress, { passive: true });
+window.addEventListener("resize", updateProgress);
+updateProgress();
